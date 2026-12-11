@@ -8,159 +8,34 @@
     <link rel="apple-touch-icon" href="/assets/home/sj-touch.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Reddit+Mono:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="/styles.css?v=202611171906" />
-    <style>
-      .about-page .about-greeting {
-        animation: none !important;
-        transform: rotate(-3deg) !important;
-      }
-
-      html:has(body.about-page.home-page) {
-        overflow: hidden;
-        height: 100%;
-      }
-
-      body.about-page.home-page {
-        overflow: hidden;
-        height: 100svh;
-      }
-
-      @media (min-width: 961px) {
-        body.about-page.home-page {
-          --home-edge-inline: clamp(28px, 4.2vw, 52px);
-        }
-
-        body.about-page.home-page .home-layout {
-          padding-left: var(--home-edge-inline) !important;
-          padding-right: var(--home-edge-inline) !important;
-        }
-
-        body.about-page.home-page .home-sidebar {
-          left: var(--home-edge-inline) !important;
-        }
-
-        body.about-page.home-page .home-clock {
-          right: var(--home-edge-inline) !important;
-          text-align: right !important;
-        }
-
-        body.about-page.home-page .home-main {
-          align-items: stretch !important;
-        }
-
-        body.about-page.home-page .home-main-inner {
-          width: 100% !important;
-          max-width: none !important;
-          align-items: stretch !important;
-        }
-
-        body.about-page.home-page .about-home-footer {
-          align-self: stretch !important;
-          width: 100% !important;
-          justify-content: flex-end !important;
-          padding-right: 0 !important;
-        }
-
-        body.about-page.home-page .about-home-footer p {
-          text-align: right !important;
-        }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Rubik:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/brand.css?v=20261211" />
   </head>
-  <body class="about-page home-page">
-  <div class="home-layout">
-      <aside class="home-sidebar" aria-label="Site navigation">
-        <nav class="home-sidebar-nav">
-          <ul class="home-sidebar-list">
-            <li>
-              <a class="home-sidebar-link" href="/">Home</a>
-            </li>
-            <li>
-              <a class="home-sidebar-link is-active" href="/about-me/" aria-current="page">About</a>
-            </li>
-            <li class="home-sidebar-group" tabindex="0">
-              <span class="home-sidebar-label home-sidebar-contact">Contact</span>
-              <ul class="home-sidebar-sublist">
-                <li class="home-sidebar-email-item">
-                  <span class="home-sidebar-sub-arrow" aria-hidden="true">↳</span>
-                  <button class="home-sidebar-link home-sidebar-button is-muted" type="button" data-home-copy-email>
-                    Email
-                  </button>
-                  <span class="home-copy-flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden
-                    >copied!</span
-                  >
-                </li>
-                <li>
-                  <a
-                    class="home-sidebar-link is-muted"
-                    href="https://www.linkedin.com/in/subinjo68/"
-                    target="_blank"
-                    rel="noreferrer"
-                    >LinkedIn</a
-                  >
-                </li>
-                <li>
-                  <a class="home-sidebar-link is-muted" href="/resume.html" target="_blank" rel="noreferrer">Resume</a>
-                </li>
-              </ul>
-            </li>
-          </ul>
+  <body class="home-page brand">
+    <div class="b-wrap">
+      <aside class="b-side" aria-label="Site navigation">
+        <a href="/" class="b-wm" aria-label="Subin Jo, home">subin jo<span>.</span></a>
+        <nav class="b-nav" aria-label="Main">
+          <a href="/">Work</a>
+          <a href="/about-me/" aria-current="page">About</a>
+          <a href="/resume.html" target="_blank" rel="noreferrer">Resume ↗</a>
         </nav>
-      </aside>
-
-      <main class="home-main">
-        <div class="home-main-inner">
-        <header class="home-topbar">
-          <p class="home-clock" id="home-clock" aria-live="polite">Seoul, KR —:—:—</p>
-        </header>
-
-        <div class="about-shell">
-      <section class="about-content" aria-label="About Subin Jo">
-        <div class="about-collage" aria-label="Personal photo collage">
-          <figure class="about-photo about-photo-1">
-            <span class="photo-number">1</span>
-            <img src="/assets/about/about-1.jpeg" alt="Subin as a child" />
-          </figure>
-
-          <figure class="about-photo about-photo-2">
-            <span class="photo-number">2</span>
-            <img src="/assets/about/about-2.jpeg" alt="Subin after moving to Seattle" />
-          </figure>
-
-          <figure class="about-photo about-photo-3">
-            <span class="photo-number">3</span>
-            <img src="/assets/about/about-3.jpeg" alt="Subin studying abroad in Singapore" />
-          </figure>
-
-          <figure class="about-photo about-photo-4">
-            <span class="photo-number">4</span>
-            <img src="/assets/about/about-4.jpeg" alt="Subin building what is next" />
-          </figure>
-
-          <div class="about-caption">
-            <span>1&nbsp; Born and raised in Korea</span>
-            <span>2&nbsp; Moved to Seattle</span>
-            <span>3&nbsp; Studied abroad in Singapore</span>
-            <span>4&nbsp; Building what's next</span>
+        <p id="home-clock" class="b-muted" style="margin:0;font-size:13px" aria-live="polite">Seoul, KR —:—:—</p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="b-links">
+            <button class="b-linkbtn" type="button" data-home-copy-email>Email</button>
+            <a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="/resume.html" target="_blank" rel="noreferrer">Resume ↗</a>
+            <span class="b-flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>copied!</span>
           </div>
         </div>
+      </aside>
 
-        <article class="about-letter">
-          <h1 class="about-title">
-            <img
-              class="about-greeting"
-              src="/assets/about/nice-to-e-meet-you.svg"
-              alt="nice to e-meet you :)"
-              width="973"
-              height="302"
-              decoding="async"
-            />
-          </h1>
-
+      <main class="b-main">
+        <section class="b-about-intro" aria-label="About Subin Jo">
+          <h1 style="margin:0"><img class="b-greet" src="/assets/about/nice-to-e-meet-you.svg" alt="nice to e-meet you :)" width="973" height="302" decoding="async" /></h1>
+          <div class="b-letter">
           <p>Hi, I'm Subin, but feel free to call me Sue.</p>
 
           <p class="about-degree-copy">
@@ -191,17 +66,21 @@
           <p>Thanks for visiting, I hope you enjoy exploring my work.</p>
 
           <p>Kind regards,</p>
+          <img class="b-sign" src="/assets/about/signature.png" alt="Subin Jo signature" />
+          </div>
+        </section>
 
-          <img class="about-signature" src="/assets/about/signature.png" alt="Subin Jo signature" />
-
-        </article>
-      </section>
+        <div class="b-photos" aria-label="Personal photos">
+            <figure><img src="/assets/about/about-1.jpeg" alt="Subin as a child" loading="lazy" /><figcaption><b>1</b>Born and raised in Korea</figcaption></figure>
+            <figure><img src="/assets/about/about-2.jpeg" alt="Subin after moving to Seattle" loading="lazy" /><figcaption><b>2</b>Moved to Seattle</figcaption></figure>
+            <figure><img src="/assets/about/about-3.jpeg" alt="Subin studying abroad in Singapore" loading="lazy" /><figcaption><b>3</b>Studied abroad in Singapore</figcaption></figure>
+            <figure><img src="/assets/about/about-4.jpeg" alt="Subin building what is next" loading="lazy" /><figcaption><b>4</b>Building what's next</figcaption></figure>
         </div>
 
-        <footer class="home-footer about-home-footer">
-          <p>2026 ©unostd<span class="home-footer-updated">Last updated: Nov 15th 2026</span></p>
+        <footer class="b-foot">
+          <a href="mailto:suubinjo@gmail.com" class="b-cta">Let's make something<br />people can <span>decide with.</span> ↗</a>
+          <span class="b-meta">Designed &amp; built by Subin Jo · © 2026</span>
         </footer>
-        </div>
       </main>
     </div>
 

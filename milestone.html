@@ -13,51 +13,39 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/styles.css?v=202611171906" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Rubik:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/brand.css?v=20261211" />
   </head>
-  <body class="milestone-page case-page">
-    <main class="case-study-shell">
-      <a class="case-nav-top" href="#top" aria-label="Back to top">Top</a>
-      <aside
-        class="section-index"
-        aria-label="Case study navigation"
-        data-sections="tdlr:Overview,problem:The problem,research:Research,ideation:Ideation,solution:Solution,delivery:Delivery,reflection:Reflection"
-      >
-        <a class="case-nav-back" href="/" aria-label="Back to home"><svg viewBox="1.2 0.2 15.4 12" aria-hidden="true" focusable="false"><path d="M15.6 11.2C15.6 7.6 13.4 4.6 9.8 4.2H2.5M5.4 1.3 2.3 4.2 5.4 7.1" fill="none" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</a>
-      </aside>
-      <div class="case-scroll">
-      <div class="case-sheet">
-      <div class="case-sheet-cap" aria-hidden="true"></div>
-      <section id="top" class="case-study-hero">
-        <div class="case-hero-content">
-          <div class="case-hero-copy">
-            <p class="case-award milestone-award">
-              <span class="case-award-pill">Class Project</span>
-              <span class="case-award-client"><span class="case-award-prefix">Designed for</span><a href="https://www.maybank2u.com.sg/" target="_blank" rel="noreferrer">Maybank Singapore</a><span class="case-award-badge case-award-badge-maybank" aria-hidden="true"><img src="/assets/milestone/maybank-sg-logo.png" alt="" onerror="this.hidden=true; this.parentElement.dataset.fallback='SG'" /></span></span>
-            </p>
-            <h1>Milestone Seed</h1>
-            <p class="case-deck">Helping Singapore's young families navigate financial transitions with confidence</p>
-
-            <dl class="case-facts">
-              <div>
-                <dt>Timeline</dt>
-                <dd>Aug - Nov 2025 (4 months)</dd>
-              </div>
-              <div>
-                <dt>Team</dt>
-                <dd>3 Product Designers (Me)</dd>
-              </div>
-              <div>
-                <dt>Deliverables</dt>
-                <dd>Interactive Prototype, Service Blueprint, Presentation, Demo Video, Flyer</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="case-hero-media milestone-hero-media" aria-label="Milestone Seed service preview">
-            <img src="/assets/home/milestone-preview.svg" alt="Milestone Seed service preview" />
+  <body class="milestone-page case-page brand">
+    <div class="b-wrap">
+      <aside class="b-side" aria-label="Site navigation">
+        <a href="/" class="b-wm" aria-label="Subin Jo, home">subin jo<span>.</span></a>
+        <a class="b-back" href="/">← All work</a>
+        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="tdlr:Overview,problem:The problem,research:Research,ideation:Ideation,solution:Solution,delivery:Delivery,reflection:Reflection"></nav>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="b-links">
+            <button class="b-linkbtn" type="button" data-home-copy-email>Email</button>
+            <a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="/resume.html" target="_blank" rel="noreferrer">Resume ↗</a>
+            <span class="b-flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>copied!</span>
           </div>
         </div>
-      </section>
+      </aside>
+
+      <main class="b-main">
+        <header id="top" class="b-head">
+          <p class="b-kicker">Maybank Singapore<i>•</i>Class project<i>•</i>2025</p>
+          <h1 class="b-h1">Milestone Seed: helping Singapore's young families navigate financial transitions <span>with confidence.</span></h1>
+          <dl class="b-facts">
+            <div><dt>Timeline</dt><dd>Aug - Nov 2025 (4 months)</dd></div>
+            <div><dt>Team</dt><dd>3 Product Designers (Me)</dd></div>
+            <div><dt>My role</dt><dd>Product Designer</dd></div>
+            <div><dt>Deliverables</dt><dd>Interactive Prototype, Service Blueprint, Presentation, Demo Video, Flyer</dd></div>
+          </dl>
+          <div class="b-stage" style="background:#F3EDCB"><div class="b-glow" style="background:#FFE27A"></div><img class="b-tint" src="/assets/home/milestone-preview.svg" alt="Milestone Seed service preview" /></div>
+        </header>
+
+        <div class="case-sheet">
 
       <section id="tdlr" class="case-study-section case-study-tdlr-section milestone-tdlr-section">
         <div class="case-study-tdlr-box">
@@ -434,12 +422,14 @@
           </a>
         </div>
       </nav>
-      </div>
-      <footer class="home-footer">
-        <p>2026 ©unostd<span class="home-footer-updated">Last updated: Nov 15th 2026</span></p>
-      </footer>
-      </div>
-    </main>
+        </div>
+
+        <footer class="b-foot">
+          <a href="mailto:suubinjo@gmail.com" class="b-cta">Let's make something<br />people can <span>decide with.</span> ↗</a>
+          <span class="b-meta">Designed &amp; built by Subin Jo · © 2026</span>
+        </footer>
+      </main>
+    </div>
     <script src="/script.js?v=202611171906"></script>
   </body>
 </html>
