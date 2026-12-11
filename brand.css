@@ -114,3 +114,13 @@ body.brand .case-sheet .ea-solution-row { width: 100%; grid-template-columns: mi
 body.brand .case-sheet .ea-solution-gif-frame { width: 100%; }
 body.brand .case-sheet .milestone-focus-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 body.brand .case-sheet .milestone-focus-goal { height: auto; min-height: 154px; padding: 20px; }
+
+/* Case pages: content centered in the viewport, nav fixed on the left */
+@media (min-width: 960px) {
+  body.case-page.brand .b-wrap { display: block; max-width: none; padding: 44px 44px 0; }
+  body.case-page.brand .b-side { position: fixed; top: 44px; left: 44px; width: 200px; }
+  body.case-page.brand .b-main { margin: 0 auto; width: min(820px, calc(100vw - 580px)); max-width: none; }
+}
+.b-top { position: fixed; top: 40px; right: 44px; z-index: 60; display: inline-flex; align-items: center; gap: 6px; font-size: 15px; color: #6b6a66; background: none; border: 0; padding: 4px 0; cursor: pointer; font-family: inherit; }
+.b-top:hover { color: #3a4de8; }
+@media (max-width: 959px) { .b-top { top: auto; bottom: 20px; right: 20px; background: #f5f4f0; padding: 8px 12px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0,0,0,.08); } }
