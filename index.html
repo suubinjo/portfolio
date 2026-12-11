@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- asset-build: 202611102305 -->
+<!-- home redesign 202612111440 -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -34,222 +34,116 @@
     <link rel="image_src" href="https://subinjo.com/assets/home/og-share.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Reddit+Mono:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="/styles.css?v=202611171906" />
-    <!-- home layout v202611110048 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Rubik:wght@700&display=swap" rel="stylesheet" />
     <style>
-      body.home-page .home-work {
-        --home-work-gap: 8px !important;
-        gap: 8px !important;
-        column-gap: 8px !important;
-        row-gap: 8px !important;
-      }
-
-      @media (min-width: 961px) {
-        body.home-page {
-          --home-edge-inline: clamp(28px, 4.2vw, 52px);
-        }
-
-        body.home-page .home-layout {
-          padding-left: var(--home-edge-inline) !important;
-          padding-right: var(--home-edge-inline) !important;
-        }
-
-        body.home-page .home-sidebar {
-          left: var(--home-edge-inline) !important;
-        }
-
-        body.home-page .home-clock {
-          right: var(--home-edge-inline) !important;
-          text-align: right !important;
-        }
-
-        body.home-page .home-main {
-          align-items: stretch !important;
-        }
-
-        body.home-page .home-main-inner {
-          width: 100% !important;
-          max-width: none !important;
-          align-items: stretch !important;
-          margin-left: auto !important;
-          margin-right: auto !important;
-        }
-
-        body.home-page .home-work {
-          width: 100% !important;
-          max-width: none !important;
-          margin-left: 0 !important;
-          margin-right: 0 !important;
-          padding: 0 !important;
-        }
-
-        body.home-page .home-work-media {
-          aspect-ratio: 16 / 10 !important;
-        }
-
-        body.home-page:not(.about-page) .home-topbar {
-          margin-bottom: clamp(14px, 2.6vh, 34px) !important;
-        }
-
-        body.home-page:not(.about-page) .home-layout {
-          padding-top: clamp(34px, 4.8vw, 62px) !important;
-        }
-
-        body.home-page:not(.about-page) .home-work {
-          margin-top: clamp(18px, 3.2vh, 34px) !important;
-        }
-      }
+      *,*::before,*::after{box-sizing:border-box}
+      html{-webkit-text-size-adjust:100%}
+      body{margin:0;background:#F5F4F0;color:#161616;font-family:"Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+      a{color:#161616;text-decoration:none}a:hover{color:#3A4DE8}
+      button{font:inherit}
+      .wrap{max-width:1400px;margin:0 auto;padding:44px;display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start}
+      .side{flex:0 1 290px;display:flex;flex-direction:column;gap:30px;font-size:15px;line-height:1.55}
+      @media (min-width:960px){.side{position:sticky;top:44px}}
+      .wm{font-family:Rubik,sans-serif;font-weight:700;font-size:30px;letter-spacing:-.045em;line-height:1;color:#161616}
+      .wm span{color:#3A4DE8}
+      .sq{position:relative;white-space:nowrap;color:#3A4DE8}
+      .sq svg{position:absolute;left:0;bottom:-7px;width:100%;height:9px;overflow:visible}
+      .nav{display:flex;flex-direction:column;gap:4px}
+      .nav a{color:#6B6A66}.nav a[aria-current]{color:#161616;font-weight:600}.nav a:hover{color:#3A4DE8}
+      .muted{color:#6B6A66}
+      .links{display:flex;gap:14px;font-size:13px;align-items:center;position:relative}
+      .linkbtn{background:none;border:0;padding:0;color:#161616;cursor:pointer}.linkbtn:hover{color:#3A4DE8}
+      .flash{font-size:12px;color:#3A4DE8;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+      .flash.is-visible{opacity:1;transform:none}
+      main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:80px}
+      .card{display:block}
+      .stage{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+      .glow{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;filter:blur(70px);opacity:.75;top:12%;left:15%}
+      .stage img{position:relative;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+      .stage img.tint{mix-blend-mode:multiply}
+      .card:hover .stage img{transform:scale(1.025)}
+      .pills{position:absolute;left:20px;top:20px;display:flex;gap:8px;z-index:2}
+      .pill{background:rgba(255,255,255,.9);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:500;color:#161616}
+      .row{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:20px}
+      .meta{font-size:13px;color:#6B6A66}
+      .t{font-size:24px;font-weight:500;margin-top:8px;letter-spacing:-.02em;transition:color .2s}
+      .t span{color:#6B6A66;font-weight:400}
+      .card:hover .t{color:#3A4DE8}
+      .go{font-size:14px;color:#3A4DE8;white-space:nowrap;opacity:0;transform:translateX(-6px);transition:all .3s}
+      .card:hover .go,.card:focus-visible .go{opacity:1;transform:none}
+      footer{margin-top:56px;padding:48px 0 8px;border-top:1px solid #E3E1DB;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end}
+      .cta{font-size:clamp(28px,2.6vw,38px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
+      .cta span{color:#3A4DE8}
+      @media (max-width:640px){.wrap{padding:24px;gap:40px}main{gap:56px}.t{font-size:20px}.go,.keyhint{display:none}}
+      @media (prefers-reduced-motion:reduce){*{transition:none!important}}
     </style>
   </head>
   <body class="home-page">
-    <div class="home-layout">
-      <aside class="home-sidebar" aria-label="Site navigation">
-        <nav class="home-sidebar-nav">
-          <ul class="home-sidebar-list">
-            <li>
-              <a class="home-sidebar-link is-active" href="/" aria-current="page">Home</a>
-            </li>
-            <li>
-              <a class="home-sidebar-link" href="/about-me/">About</a>
-            </li>
-            <li class="home-sidebar-group" tabindex="0">
-              <span class="home-sidebar-label home-sidebar-contact">Contact</span>
-              <ul class="home-sidebar-sublist">
-                <li class="home-sidebar-email-item">
-                  <span class="home-sidebar-sub-arrow" aria-hidden="true">↳</span>
-                  <button class="home-sidebar-link home-sidebar-button is-muted" type="button" data-home-copy-email>
-                    Email
-                  </button>
-                  <span class="home-copy-flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden
-                    >copied!</span
-                  >
-                </li>
-                <li>
-                  <a
-                    class="home-sidebar-link is-muted"
-                    href="https://www.linkedin.com/in/subinjo68/"
-                    target="_blank"
-                    rel="noreferrer"
-                    >LinkedIn</a
-                  >
-                </li>
-                <li>
-                  <a class="home-sidebar-link is-muted" href="/resume.html" target="_blank" rel="noreferrer">Resume</a>
-                </li>
-              </ul>
-            </li>
-          </ul>
+    <div class="wrap">
+      <aside class="side" aria-label="Site navigation">
+        <a href="/" class="wm" aria-label="Subin Jo, home">subin jo<span>.</span></a>
+        <div>
+          <p style="margin:0;color:#3E3D3A;font-size:16px">Research-first UX designer. I design for <span class="sq">the moment people decide.<svg viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C 22 1, 38 10, 60 5 S 100 1, 118 6" fill="none" stroke="#3A4DE8" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></p>
+          <p style="margin:14px 0 0;font-size:14px" class="muted">Previously at Electronic Arts and PwC Korea</p>
+        </div>
+        <nav class="nav" aria-label="Main">
+          <a href="/" aria-current="page">Work</a>
+          <a href="/about-me/">About</a>
+          <a href="/resume.html" target="_blank" rel="noreferrer">Resume ↗</a>
         </nav>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <p id="home-clock" class="muted" style="margin:0;font-size:13px" aria-live="polite">Seoul, KR —:—:—</p>
+          <div class="links">
+            <button class="linkbtn" type="button" data-home-copy-email>Email</button>
+            <a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <span class="flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>copied!</span>
+          </div>
+          <p class="muted keyhint" style="margin:0;font-size:12px">Press <kbd style="font-family:inherit;border:1px solid #D9D7D0;border-radius:4px;padding:0 5px;background:#fff">c</kbd> to copy email <span id="home-copy-flash" class="flash" role="status" aria-live="polite" hidden>copied!</span></p>
+        </div>
       </aside>
 
-      <main class="home-main" id="home">
-        <div class="home-main-inner">
-        <header class="home-topbar">
-          <p class="home-clock" id="home-clock" aria-live="polite">Seoul, KR —:—:—</p>
-        </header>
-
-        <section class="home-intro" aria-label="Introduction">
-          <div class="home-identity">
-          <div class="home-avatar-wrap" tabindex="0" aria-label="Subin Jo">
-            <svg class="home-avatar-greeting" viewBox="0 0 100 100" aria-hidden="true">
-              <defs>
-                <path id="home-avatar-greeting-arc" d="M 12 52 A 39 39 0 1 1 88 52" />
-              </defs>
-              <text>
-                <textPath href="#home-avatar-greeting-arc" startOffset="50%" text-anchor="middle">hi there!</textPath>
-              </text>
-            </svg>
-            <span class="home-avatar-disk" aria-hidden="true"></span>
-            <span class="home-avatar-photo">
-              <img
-                class="home-avatar"
-                src="/assets/home/home-avatar.png"
-                alt=""
-                width="64"
-                height="64"
-                decoding="async"
-              />
-            </span>
+      <main id="home">
+        <a href="/ea-games/" class="card">
+          <div class="stage" style="background:#07110B">
+            <img src="/assets/home/ea-preview.svg?v=2" alt="FC 26 Manager+ app screens" decoding="async" />
+            <div class="pills"><span class="pill">2026</span><span class="pill">AI · Game UX</span></div>
           </div>
-          <h1 class="home-name">
-            <img
-              class="home-name-logo"
-              src="/assets/home/subinjo.svg"
-              alt="Subin Jo"
-              width="206"
-              height="78"
-              decoding="async"
-            />
-          </h1>
+          <div class="row">
+            <div><div class="meta">Electronic Arts &nbsp;•&nbsp; Industry project</div><h2 class="t" style="margin-bottom:0">FC 26 Manager+ <span>— an AI companion for Career Mode managers</span></h2></div>
+            <span class="go">View case study →</span>
           </div>
-          <p class="home-prev">Previously @ <span>Electronic Arts</span> &amp; <span>PwC Korea</span></p>
-          <p class="home-bio">
-            I’m a product designer blending research, creativity, and human-centered thinking to turn complex problems into
-            simple, meaningful digital experiences.
-          </p>
-          <div class="home-actions">
-            <div class="home-cta">
-              <a class="home-cta-button home-cta-button-primary" href="/resume.html" target="_blank" rel="noreferrer">Resume</a>
-              <a
-                class="home-cta-button home-cta-button-secondary"
-                href="https://www.linkedin.com/in/subinjo68/"
-                target="_blank"
-                rel="noreferrer"
-                >LinkedIn</a
-              >
-            </div>
-            <div class="home-copy-hint-row">
-              <p class="home-copy-hint" id="home-copy-hint">
-                Press <kbd>c</kbd> to copy email
-              </p>
-              <span class="home-copy-flash" id="home-copy-flash" role="status" aria-live="polite" hidden>copied!</span>
-            </div>
+        </a>
+
+        <a href="/identifit/" class="card">
+          <div class="stage" style="background:#DFE4FA">
+            <div class="glow" style="background:#A9B6FF"></div>
+            <img class="tint" src="/assets/home/identifit-preview.svg" alt="Identifit app screens" loading="lazy" decoding="async" />
+            <div class="pills"><span class="pill">2025</span><span class="pill">Best Overall Design</span></div>
           </div>
-        </section>
+          <div class="row">
+            <div><div class="meta">DFA UW &nbsp;•&nbsp; Club project</div><h2 class="t" style="margin-bottom:0">Identifit <span>— a closet you actually use</span></h2></div>
+            <span class="go">View case study →</span>
+          </div>
+        </a>
 
-        <section class="home-work" aria-label="Selected work">
-          <a class="home-work-card home-work-card--ea" href="/ea-games/">
-            <div class="home-work-media" aria-hidden="true">
-              <div class="home-work-tags">
-                <span class="home-work-tag">AI Powered</span>
-              </div>
-              <img src="/assets/home/ea-preview.svg?v=2" alt="" loading="lazy" decoding="async" />
-            </div>
-            <h2 class="home-work-title">AI Powered Second Screen Experience</h2>
-          </a>
+        <a href="/milestone/" class="card">
+          <div class="stage" style="background:#F3EDCB">
+            <div class="glow" style="background:#FFE27A"></div>
+            <img class="tint" src="/assets/home/milestone-preview.svg" alt="Milestone Seed app screens" loading="lazy" decoding="async" />
+            <div class="pills"><span class="pill">2025</span><span class="pill">Fintech · Service design</span></div>
+          </div>
+          <div class="row">
+            <div><div class="meta">Maybank Singapore &nbsp;•&nbsp; Class project</div><h2 class="t" style="margin-bottom:0">Milestone Seed <span>— planning money around life events</span></h2></div>
+            <span class="go">View case study →</span>
+          </div>
+        </a>
 
-          <a class="home-work-card" href="/identifit/">
-            <div class="home-work-media" aria-hidden="true">
-              <div class="home-work-tags">
-                <span class="home-work-tag">Best Overall Design Awarded</span>
-              </div>
-              <img src="/assets/home/identifit-preview.svg" alt="" loading="lazy" decoding="async" />
-            </div>
-            <h2 class="home-work-title">Digital Closet &amp; Outfit Planning</h2>
-          </a>
-
-          <a class="home-work-card" href="/milestone/">
-            <div class="home-work-media" aria-hidden="true">
-              <div class="home-work-tags">
-                <span class="home-work-tag">Fin Tech</span>
-              </div>
-              <img src="/assets/home/milestone-preview.svg" alt="" loading="lazy" decoding="async" />
-            </div>
-            <h2 class="home-work-title">Goal-Based Financial Planning</h2>
-          </a>
-        </section>
-
-        <footer class="home-footer">
-          <p>2026 ©unostd<span class="home-footer-updated">Last updated: Nov 15th 2026</span></p>
+        <footer>
+          <a href="mailto:suubinjo@gmail.com" class="cta">Let's make something<br />people can <span>decide with.</span> ↗</a>
+          <span class="meta">Designed &amp; built by Subin Jo · © 2026</span>
         </footer>
-        </div>
       </main>
     </div>
-
     <script src="/script.js?v=202611110055"></script>
   </body>
 </html>
