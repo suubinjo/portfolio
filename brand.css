@@ -92,10 +92,8 @@ body.brand .case-sheet .case-more { margin-top: 48px; }
 .b-letter .b-sign { width: 140px; height: auto; margin-top: 8px; }
 .b-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; }
 .b-photos figure { margin: 0; }
-.b-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; display: block; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.b-photos figure:hover img { transform: translateY(-4px); }
+.b-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; display: block; }
 .b-photos figcaption { margin-top: 10px; font-size: 13px; color: #6b6a66; line-height: 1.4; }
-.b-photos figcaption b { color: #3a4de8; font-weight: 600; margin-right: 6px; }
 @media (max-width: 640px) { .b-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { body.brand * { transition: none !important; } }
 .b-stage-phone { aspect-ratio: 16 / 10; align-items: center; }
