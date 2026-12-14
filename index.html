@@ -338,8 +338,8 @@ body{overflow-x:hidden}
 <script>
 (function(){
  var c=document.querySelector('.wip-cur'),w=document.querySelector('.wipc');
- if(w&&c){w.addEventListener('mousemove',function(e){c.style.left=e.clientX+'px';c.style.top=e.clientY+'px'});
-  w.addEventListener('mouseenter',function(){c.classList.add('on')});w.addEventListener('mouseleave',function(){c.classList.remove('on')})}
+ if(w&&c){var mv=function(e){c.style.left=e.clientX+'px';c.style.top=e.clientY+'px'};document.addEventListener('mousemove',mv,{passive:true});mv({clientX:-999,clientY:-999});
+  w.addEventListener('mouseenter',function(e){mv(e);c.classList.add('on')});w.addEventListener('mouseleave',function(){c.classList.remove('on')})}
  if(location.hash==='#work'){if('scrollRestoration' in history)history.scrollRestoration='manual';
   window.scrollTo(0,0);
   addEventListener('load',function(){setTimeout(function(){var t=document.getElementById('work');window.scrollTo({top:t.getBoundingClientRect().top+scrollY-96,behavior:'smooth'})},350)})}
