@@ -6,73 +6,63 @@
     <title>Subin Jo • Product designer</title>
     <link rel="icon" href="/assets/home/sj.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/home/sj-touch.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="/styles.css?v=202611171906" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Rubik:wght@700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/brand.css?v=20261211d" />
-  </head>
-  <body class="home-page brand">
-    <div class="b-wrap">
-      <aside class="b-side" aria-label="Site navigation">
-        <a href="/" class="b-wm" aria-label="Subin Jo, home">subin jo<span>.</span></a>
-        <div>
-          <p style="margin:0;color:#3E3D3A;font-size:16px">Research-first UX designer. I design for <span class="sq">the moment people decide.<svg viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C 22 1, 38 10, 60 5 S 100 1, 118 6" fill="none" stroke="#3A4DE8" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></p>
-          <p style="margin:14px 0 0;font-size:14px" class="b-muted">Previously at Electronic Arts and PwC Korea</p>
-        </div>
-        <nav class="b-nav" aria-label="Main">
-          <a href="/">Work</a>
-          <a href="/about-me/" aria-current="page">About</a>
-          <a href="/resume.html" target="_blank" rel="noreferrer">Resume ↗</a>
-        </nav>
-        <div style="display:flex;flex-direction:column;gap:12px">
-          <p id="home-clock" class="b-muted" style="margin:0;font-size:13px" aria-live="polite">Seoul, KR —:—:—</p>
-          <div class="b-links">
-            <button class="b-linkbtn" type="button" data-home-copy-email>Email</button>
-            <a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <span class="b-flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>copied!</span>
-            <span id="home-copy-flash" class="b-flash" role="status" aria-live="polite" hidden>copied!</span>
-          </div>
-        </div>
-      </aside>
-
-      <main class="b-main">
-        <section class="b-about-intro" aria-label="About Subin Jo">
-          <h1 class="b-greet-t">Nice to e-meet you <span>:)</span></h1>
-          <div class="b-letter">
-          <p>Hi, I'm Subin, but feel free to call me Sue.</p>
-
-          <p class="about-degree-copy">
-            Originally from Seoul, South Korea, I moved to Seattle in 2022 and recently graduated from the University of Washington with a degree in
-            <span class="hcde-tooltip-wrap about-hcde-tooltip-wrap" tabindex="0"><span class="hcde-link">Human Centered Design &amp; Engineering (HCDE)</span><span class="hcde-tooltip" role="tooltip"><strong>What is HCDE?</strong><span>We learn how people think &amp; use that<br />to design better tech (｡'ᴗ'｡)ﾉ*</span></span></span>
-            and a minor in Informatics.
-          </p>
-
-          <p>
-            Living and studying across different places, including Seoul, Seattle, London, and Singapore, has taught me to see problems from different perspectives. That experience shapes the way I approach design. I love understanding how people think, uncovering their needs through research, and turning those insights into intuitive, meaningful digital experiences.
-          </p>
-
-          <p>Thanks for visiting, I hope you enjoy exploring my work.</p>
-
-          <p>Kind regards,</p>
-          <img class="b-sign" src="/assets/about/signature.png" alt="Subin Jo signature" />
-          </div>
-        </section>
-
-        <div class="b-photos" aria-label="Personal photos">
-            <figure><img src="/assets/about/about-1.jpeg" alt="Subin as a child" loading="lazy" /><figcaption>Born and raised in Korea</figcaption></figure>
-            <figure><img src="/assets/about/about-2.jpeg" alt="Subin after moving to Seattle" loading="lazy" /><figcaption>Moved to Seattle</figcaption></figure>
-            <figure><img src="/assets/about/about-3.jpeg" alt="Subin studying abroad in Singapore" loading="lazy" /><figcaption>Studied abroad in Singapore</figcaption></figure>
-            <figure><img src="/assets/about/about-4.jpeg" alt="Subin building what is next" loading="lazy" /><figcaption>Building what's next</figcaption></figure>
-        </div>
-
-        <footer class="b-foot">
-          <a href="mailto:suubinjo@gmail.com" class="b-cta">Let's make something<br />people can <span>decide with.</span> ↗</a>
-          <span class="b-meta">Designed &amp; built by Subin Jo · © 2026</span>
-        </footer>
-      </main>
-    </div>
-
-    <script src="/script.js?v=202611110055"></script>
-  </body>
+  <link rel="stylesheet" href="/assets/v2.css?v=20261214b" />
+<style>
+.ab-hero{text-align:center;padding:12vh 24px 0}
+.ab-hero h1{margin:0;font-weight:600;font-size:clamp(44px,6.2vw,92px);line-height:.98;letter-spacing:-.055em}
+.ab-hero p{margin:26px auto 0;max-width:560px;font-size:18px;color:var(--body)}
+.ab-wrap{max-width:1440px;margin:0 auto;padding:96px 32px 0}
+.ab-panel{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start;background:var(--panel);border-radius:40px;padding:56px}
+.ab-photo{margin:0;position:sticky;top:96px}
+.ab-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.ab-letter{font-size:19px;line-height:1.6;color:var(--body);max-width:620px;padding-top:8px}
+.ab-letter p{margin:0 0 20px}
+.ab-letter strong{color:var(--ink);font-weight:500}
+.ab-sign{width:150px;display:block;margin-top:4px}
+.ab-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin:40px 0 0;padding-top:28px;border-top:1px solid #E3E3E8}
+.ab-facts dt{font-size:14px;color:var(--mute)}
+.ab-facts dd{margin:4px 0 0;font-size:16px;color:var(--ink)}
+.ab-h{margin:120px 0 28px;padding-left:8px;font-size:clamp(32px,3.4vw,48px);font-weight:600;letter-spacing:-.045em;line-height:1.1}
+.ab-ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;background:var(--panel);border-radius:40px;padding:56px}
+.ab-ph figure{margin:0}
+.ab-ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.ab-ph figure:hover img{transform:scale(1.02)}
+.ab-ph figcaption{margin-top:16px;font-size:19px;font-weight:600;letter-spacing:-.03em}
+.ab-ph figcaption span{display:block;margin-top:2px;font-size:15px;font-weight:400;color:var(--mute);letter-spacing:0}
+@media (max-width:900px){.ab-panel{grid-template-columns:1fr;padding:24px;gap:32px;border-radius:28px}.ab-photo{position:static}.ab-ph{grid-template-columns:1fr;padding:24px;border-radius:28px}.ab-wrap{padding:64px 12px 0}.ab-letter{font-size:17px}.ab-h{margin-top:80px}}
+</style>
+</head>
+  <body class="home-page v2">
+<header class="nv"><nav aria-label="Main"><a href="/">Work<sup>4</sup></a><a href="/about-me/" aria-current="page">About</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a></nav></header>
+<section class="ab-hero" aria-label="About Subin Jo">
+<h1 class="rise d1">Hi, I’m Subin.<br />Call me Sue.</h1>
+<p class="rise d2">A product designer from Seoul who loves understanding how people think, and turning that into products they can use.</p>
+</section>
+<div class="ab-wrap">
+<section class="ab-panel rise d3">
+<figure class="ab-photo"><img src="/assets/about/about-4.jpeg" alt="Subin Jo" /></figure>
+<div class="ab-letter">
+<p>Originally from Seoul, South Korea, I moved to Seattle in 2022 and recently graduated from the University of Washington with a degree in <strong>Human Centered Design &amp; Engineering</strong> and a minor in Informatics.</p>
+<p>Living and studying across different places, including Seoul, Seattle, London, and Singapore, has taught me to see problems from different perspectives. That experience shapes the way I approach design. I love understanding how people think, uncovering their needs through research, and turning those insights into intuitive, meaningful digital experiences.</p>
+<p>Thanks for visiting, I hope you enjoy exploring my work.</p>
+<p style="margin-bottom:4px">Kind regards,</p>
+<img class="ab-sign" src="/assets/about/signature.png" alt="Subin Jo signature" />
+<dl class="ab-facts">
+<div><dt>Previously</dt><dd>Electronic Arts, PwC Korea</dd></div>
+<div><dt>Education</dt><dd>University of Washington, HCDE</dd></div>
+<div><dt>Based in</dt><dd>Seoul, South Korea</dd></div>
+<div><dt>Languages</dt><dd>Korean, English</dd></div>
+</dl>
+</div>
+</section>
+<h2 class="ab-h">Along the way</h2>
+<section class="ab-ph" aria-label="Personal photos">
+<figure><img src="/assets/about/about-1.jpeg" alt="Subin as a child" loading="lazy" /><figcaption>Seoul<span>Born and raised in Korea</span></figcaption></figure>
+<figure><img src="/assets/about/about-2.jpeg" alt="Subin after moving to Seattle" loading="lazy" /><figcaption>Seattle<span>Moved for university in 2022</span></figcaption></figure>
+<figure><img src="/assets/about/about-3.jpeg" alt="Subin studying abroad in Singapore" loading="lazy" /><figcaption>Singapore<span>Studied abroad at NUS</span></figcaption></figure>
+</section>
+</div>
+<footer class="ft"><div class="in"><h2>Let’s work together.<br /><button type="button" data-home-copy-email>suubinjo@gmail.com</button></h2><div class="l"><a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a><span class="flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>Copied</span><span id="home-copy-flash" class="flash" role="status" aria-live="polite" hidden>Copied</span></div></div></footer>
+<script src="/script.js?v=20261214b"></script>
+</body>
 </html>
