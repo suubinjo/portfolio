@@ -4,11 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Subin Jo • Product designer</title>
-    <link rel="icon" href="/assets/home/favicon.svg?v=3" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/assets/home/favicon-180.png?v=3" />
-  <link rel="stylesheet" href="/assets/v2.css?v=20261214c" />
+    <link rel="icon" href="/assets/home/favicon.svg?v=4" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/home/favicon-180.png?v=4" />
+  <link rel="stylesheet" href="/assets/v2.css?v=20261214e" />
 <style>
 .ab-hero{text-align:center;padding:12vh 24px 0}
+.ab-hero h1{margin-bottom:0}
 .ab-hero h1{margin:0;font-weight:600;font-size:clamp(44px,6.2vw,92px);line-height:.98;letter-spacing:-.055em}
 .ab-hero p{margin:26px auto 0;max-width:560px;font-size:18px;color:var(--body)}
 .ab-wrap{max-width:1240px;margin:0 auto;padding:96px 40px 0}
@@ -18,6 +19,10 @@
 .ab-letter{font-size:19px;line-height:1.6;color:var(--body);max-width:620px;padding-top:8px}
 .ab-letter p{margin:0 0 20px}
 .ab-letter strong{color:var(--ink);font-weight:500}
+.hcde{position:relative;color:var(--ink);text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:1.5px;text-underline-offset:4px;cursor:help;outline:none}
+.hcde .tip{position:absolute;left:50%;bottom:calc(100% + 12px);width:max-content;max-width:300px;padding:12px 14px 13px;border-radius:12px;background:#171717;color:#E9E8E4;font-size:14px;line-height:1.5;text-align:left;opacity:0;transform:translate(-50%,8px);pointer-events:none;transition:opacity .18s,transform .18s;z-index:20}
+.hcde .tip b{display:block;margin-bottom:4px;color:#fff;font-weight:500}
+.hcde:hover .tip,.hcde:focus .tip{opacity:1;transform:translate(-50%,0)}
 .ab-sign{width:150px;display:block;margin-top:4px}
 .ab-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin:40px 0 0;padding-top:28px;border-top:1px solid var(--line)}
 .ab-facts dt{font-size:14px;color:var(--mute)}
@@ -25,9 +30,8 @@
 .ab-h{margin:120px 0 28px;font-size:clamp(32px,3.4vw,48px);font-weight:600;letter-spacing:-.045em;line-height:1.1}
 .ab-ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .ab-ph figure{margin:0}
-.ab-ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.ab-ph figure:hover img{transform:scale(1.02)}
-.ab-ph figcaption{transition:color .2s}.ab-ph figure:hover figcaption{color:var(--acc)}
+.ab-ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+
 .ab-letter strong{transition:color .2s}
 .ab-ph figcaption{margin-top:16px;font-size:19px;font-weight:600;letter-spacing:-.03em}
 .ab-ph figcaption span{display:block;margin-top:2px;font-size:15px;font-weight:400;color:var(--mute);letter-spacing:0}
@@ -38,13 +42,12 @@
 <header class="nv"><nav aria-label="Main"><a href="/">Work<sup>4</sup></a><a href="/about-me/" aria-current="page">About</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a></nav></header>
 <section class="ab-hero" aria-label="About Subin Jo">
 <h1 class="rise d1">Hi, I’m Subin.<br />Call me Sue.</h1>
-<p class="rise d2">A product designer from Seoul who loves understanding how people think, and turning that into products they can use.</p>
 </section>
 <div class="ab-wrap">
 <section class="ab-panel rise d3">
 <figure class="ab-photo"><img src="/assets/about/about-4.jpeg" alt="Subin Jo" /></figure>
 <div class="ab-letter">
-<p>Originally from Seoul, South Korea, I moved to Seattle in 2022 and recently graduated from the University of Washington with a degree in <strong>Human Centered Design &amp; Engineering</strong> and a minor in Informatics.</p>
+<p>Originally from Seoul, South Korea, I moved to Seattle in 2022 and recently graduated from the University of Washington with a degree in <span class="hcde" tabindex="0">Human Centered Design &amp; Engineering<span class="tip" role="tooltip"><b>What is HCDE?</b>We learn how people think &amp; use that to design better tech (｡'ᴗ'｡)ﾉ*</span></span> and a minor in Informatics.</p>
 <p>Living and studying across different places, including Seoul, Seattle, London, and Singapore, has taught me to see problems from different perspectives. That experience shapes the way I approach design. I love understanding how people think, uncovering their needs through research, and turning those insights into intuitive, meaningful digital experiences.</p>
 <p>Thanks for visiting, I hope you enjoy exploring my work.</p>
 <p style="margin-bottom:4px">Kind regards,</p>
@@ -65,6 +68,6 @@
 </section>
 </div>
 <footer class="ft"><div class="in"><h2>Let’s work together.<br /><button type="button" data-home-copy-email>suubinjo@gmail.com</button></h2><div class="l"><a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a><span class="flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>Copied</span><span id="home-copy-flash" class="flash" role="status" aria-live="polite" hidden>Copied</span></div></div></footer>
-<script src="/script.js?v=20261214c"></script>
+<script src="/script.js?v=20261214d"></script>
 </body>
 </html>
