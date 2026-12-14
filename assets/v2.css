@@ -41,3 +41,10 @@ body.v2{margin:0;background:#fff !important;color:var(--ink);font-family:var(--s
 
 .v2 header.nv{transition:transform .35s cubic-bezier(.2,.8,.2,1) !important}
 .v2 header.nv.hid{transform:translateY(-100%) !important}
+
+.v2 .cpw{position:relative;display:inline-block}
+.v2 .cp-msg{font-size:13px;font-weight:400;letter-spacing:0;color:var(--mute);opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.v2 .cp-msg.on{opacity:1}
+.v2 .cpw .v2 .cp-msg{position:absolute;left:0;top:calc(100% + 6px);white-space:nowrap;transform:translateY(-3px)}
+.v2 .cpw .v2 .cp-msg.on{transform:none}
+.v2 .ftm{display:inline-block;margin-left:14px;vertical-align:middle;font-size:15px !important}
