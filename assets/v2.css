@@ -11,17 +11,17 @@ body.v2{margin:0;background:#fff !important;color:var(--ink);font-family:var(--s
 .v2 .nv{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .v2 .nv nav{display:flex;justify-content:center;align-items:center;gap:30px;height:72px;font-size:20px;font-weight:600;letter-spacing:-.035em}
 .v2 .nv a{color:#C9C7C2;transition:color .2s}
-.v2 .nv a:hover,.v2 .nv a[aria-current]{color:var(--ink)}
-.v2 .nv sup{font-size:11px;font-weight:500;color:var(--mute);margin-left:2px;letter-spacing:0}
+.v2 .nv a:hover,.v2 .nv a[aria-current]{color:var(--acc)}
+.v2 .nv sup{font-size:11px;font-weight:500;color:var(--acc);margin-left:2px;letter-spacing:0}
 
 /* footer */
 .v2 .ft{margin-top:160px}
 .v2 .ft .in{max-width:1440px;margin:0 auto;padding:48px 88px 56px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .v2 .ft h2{margin:0;font-weight:600;letter-spacing:-.045em;font-size:clamp(28px,3vw,40px);line-height:1.2}
 .v2 .ft h2 button{display:inline-block;margin-top:6px;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:var(--ink);text-decoration:underline;text-decoration-color:#D9D7D2;text-decoration-thickness:2px;text-underline-offset:8px;transition:text-decoration-color .2s}
-.v2 .ft h2 button:hover{text-decoration-color:var(--ink)}
+.v2 .ft h2 button:hover{text-decoration-color:var(--acc)}
 .v2 .ft .l{display:flex;gap:22px;font-size:14px;color:var(--body);align-items:center}
-.v2 .ft .l a:hover{color:var(--ink)}
+.v2 .ft .l a:hover{color:var(--acc)}
 .v2 .flash{color:var(--mute);opacity:0;transition:opacity .2s}.v2 .flash.is-visible{opacity:1}
 
 /* entrance */
