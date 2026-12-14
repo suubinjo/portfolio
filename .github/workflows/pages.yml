@@ -28,6 +28,11 @@ jobs:
       - name: Build clean URLs
         run: |
           mkdir -p _site
+          if [ -f OFFLINE ]; then
+            printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+            echo "Site is offline (OFFLINE file present)."
+            exit 0
+          fi
           rsync -a \
             --exclude _site \
             --exclude .git \
