@@ -53,7 +53,22 @@ body.v2 .case-sheet .ea-reflection-callout{font-weight:600;letter-spacing:-.03em
 body.v2 .case-sheet .ea-highlight{background:linear-gradient(transparent 60%,#ECECF2 60%) !important;color:inherit !important}
 body.v2 .case-sheet .jump-solution-button{background:var(--ink) !important;color:#fff !important;border-radius:999px !important;border:0 !important;text-transform:none !important;letter-spacing:0 !important;font-weight:500;font-family:var(--sans) !important}
 body.v2 .case-sheet a:not(.jump-solution-button):not(.case-more-link):not(.milestone-solution-prototype):not(.ea-solution-prototype){text-decoration:underline;text-decoration-color:#CFCDC8;text-underline-offset:4px}
-body.v2 .case-more{margin-top:120px !important}
+body.v2 .cm{margin-top:140px;width:100%}
+body.v2 .cm a,body.v2 .cm span{text-decoration:none !important}
+body.v2 .cm-l{margin:0 0 16px;font-size:15px;color:var(--mute)}
+body.v2 .cm-row{display:flex;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:24px}
+body.v2 .cm-i{display:flex;flex-direction:column;gap:6px}
+body.v2 .cm-n{align-items:flex-end;text-align:right;margin-left:auto}
+body.v2 .cm-k{font-size:14px;color:var(--mute)}
+body.v2 .cm-r{display:inline-flex;align-items:center;gap:10px;font-size:26px;font-weight:600;letter-spacing:-.04em;color:var(--ink);transition:color .2s}
+body.v2 a.cm-i:hover .cm-r{color:var(--acc)}
+body.v2 .cm-ar{font-weight:400;transition:transform .25s}
+body.v2 a.cm-p:hover .cm-ar{transform:translateX(-4px)}body.v2 a.cm-n:hover .cm-ar{transform:translateX(4px)}
+body.v2 .cm-wip .cm-r{color:#C2C0BB}
+body.v2 .cm-s{font-size:13px;color:var(--mute)}
+body.v2 header.nv{transition:transform .35s cubic-bezier(.2,.8,.2,1) !important}
+body.v2 header.nv.hid{transform:translateY(-100%) !important}
+@media (max-width:760px){body.v2 .cm-r{font-size:20px}}
 body.v2 .case-more-link{font-family:var(--sans);font-size:20px;font-weight:600;letter-spacing:-.03em}
 body.v2 .case-more-link:hover{color:var(--acc)}
 body.v2 .b-top{position:fixed;top:110px;bottom:auto;right:40px;background:none;border:0;border-radius:0;box-shadow:none;padding:0;font-size:14px;line-height:1.55;font-weight:400;color:var(--mute);font-family:var(--sans)}
@@ -77,7 +92,7 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 
       <main class="b-main">
         <header id="top" class="b-head">
-          <p class="b-kicker"><span class="kp">Club project</span><span class="kp">Best Overall Design</span><span class="kf">Designed at <a href="https://www.designforamerica.com" target="_blank" rel="noreferrer"><img src="/assets/identifit/dfa-logo.svg" alt="" />Design for America UW</a></span></p>
+          <p class="b-kicker"><span class="kp">Club project</span><span class="kf">1st Winner of <a href="https://www.designforamerica.com" target="_blank" rel="noreferrer"><img src="/assets/identifit/dfa-logo.svg" alt="" />Design for America UW 24-25</a></span></p>
           <h1 class="b-h1">Identifit: a virtual closet that brings clarity to what you own, <span>helps you create outfits and explore new styles.</span></h1>
           <dl class="b-facts">
             <div><dt>Timeline</dt><dd>Jan - May 2025 (5 months)</dd></div>
@@ -493,19 +508,7 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
         </p>
         <div class="identifit-reflection-divider" aria-hidden="true"></div>
       </section>
-      <nav class="case-more" aria-label="Other projects">
-        <p class="case-more-label">Other projects</p>
-        <div class="case-more-row">
-          <a class="case-more-link" href="/ea-games/">
-            <span class="case-more-arrow" aria-hidden="true">←</span>
-            <span>FC 26 Manager +</span>
-          </a>
-          <a class="case-more-link case-more-link-next" href="/milestone/">
-            <span>Milestone Seed</span>
-            <span class="case-more-arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </nav>
+      <nav class="cm" aria-label="Other projects"><p class="cm-l">Other projects</p><div class="cm-row"><a class="cm-i cm-p" href="/ea-games/"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">FC 26 Manager+</span></span></a><a class="cm-i cm-n" href="/milestone/"><span class="cm-k">Next</span><span class="cm-r"><span class="cm-t">Milestone Seed</span><span class="cm-ar" aria-hidden="true">→</span></span></a></div></nav>
         </div>
 
         
@@ -513,5 +516,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
     </div>
 <footer class="ft"><div class="in"><h2>Let’s work together.<br /><button type="button" data-home-copy-email>suubinjo@gmail.com</button></h2><div class="l"><a href="https://www.linkedin.com/in/subinjo68/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a><span class="flash home-sidebar-copy-flash" role="status" aria-live="polite" hidden>Copied</span><span id="home-copy-flash" class="flash" role="status" aria-live="polite" hidden>Copied</span></div></div></footer>
     <script src="/script.js?v=20261214d"></script>
-  </body>
+  <script>
+(function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
+</script>
+</body>
 </html>
