@@ -508,8 +508,10 @@ async function copySiteEmail(source = "hint") {
   window.location.href = `mailto:${SITE_EMAIL}`;
 }
 
-homeCopyEmailButton?.addEventListener("click", () => {
-  void copySiteEmail("sidebar");
+document.querySelectorAll("[data-home-copy-email]").forEach((button) => {
+  button.addEventListener("click", () => {
+    void copySiteEmail("sidebar");
+  });
 });
 
 if (homeClock) {
