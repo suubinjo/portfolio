@@ -38,3 +38,6 @@ body.v2{margin:0;background:#fff !important;color:var(--ink);font-family:var(--s
   .v2 .ft .in{padding:40px 20px 44px}
 }
 @media (prefers-reduced-motion:reduce){.v2 .rise{animation:none}}
+
+.v2 header.nv{transition:transform .35s cubic-bezier(.2,.8,.2,1) !important}
+.v2 header.nv.hid{transform:translateY(-100%) !important}
