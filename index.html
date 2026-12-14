@@ -340,9 +340,10 @@ body{overflow-x:hidden}
  var c=document.querySelector('.wip-cur'),w=document.querySelector('.wipc');
  if(w&&c){var mv=function(e){c.style.left=e.clientX+'px';c.style.top=e.clientY+'px'};document.addEventListener('mousemove',mv,{passive:true});mv({clientX:-999,clientY:-999});
   w.addEventListener('mouseenter',function(e){mv(e);c.classList.add('on')});w.addEventListener('mouseleave',function(){c.classList.remove('on')})}
- if(location.hash==='#work'){if('scrollRestoration' in history)history.scrollRestoration='manual';
-  window.scrollTo(0,0);
-  addEventListener('load',function(){setTimeout(function(){var t=document.getElementById('work');window.scrollTo({top:t.getBoundingClientRect().top+scrollY-96,behavior:'smooth'})},350)})}
+ if(location.hash==='#work'||/[?&]to=work/.test(location.search)){if('scrollRestoration' in history)history.scrollRestoration='manual';
+  history.replaceState(null,'',location.pathname);window.scrollTo(0,0);
+  var go=function(){var t=document.getElementById('work');window.scrollTo({top:t.getBoundingClientRect().top+scrollY-96,behavior:'smooth'})};
+  if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){setTimeout(go,900)});else setTimeout(go,900)}
 })();
 </script>
 <script>
