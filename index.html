@@ -285,7 +285,10 @@ body{overflow-x:hidden}
 .wc h2{margin-top:18px !important;max-width:560px;line-height:1.3 !important}
 @media (max-width:900px){.wp{padding-left:20px !important;padding-right:20px !important}.wp-in{gap:48px !important}.pls{left:12px;top:12px}}
 
-.sent{min-height:64vh !important}
+
+.wp .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.wp .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.wp .rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
   <body class="home-page pz">
@@ -349,6 +352,12 @@ body{overflow-x:hidden}
 (function(){var E='suubinjo@gmail.com';function cp(){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(E).catch(fb);fb();return Promise.resolve()}
 function fb(){var t=document.createElement('textarea');t.value=E;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove()}
 document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.querySelector('.cp-msg'),tm;b.addEventListener('click',function(){cp();if(!m)return;m.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){m.classList.remove('on')},1800)})})})();
+</script>
+<script>
+(function(){var els=[].slice.call(document.querySelectorAll('#work .wp-h,#work .wc'));if(!('IntersectionObserver' in window))return;
+els.forEach(function(e,i){e.classList.add('rv');if(e.classList.contains('wc'))e.style.transitionDelay=((i-1)%2*0.12)+'s'});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+els.forEach(function(e){io.observe(e)})})();
 </script>
 </body>
 </html>
