@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="/styles.css?v=202611171906" />
     
     <link rel="stylesheet" href="/brand.css?v=20261211c" />
-  <link rel="stylesheet" href="/assets/v2.css?v=20261215p" />
+  <link rel="stylesheet" href="/assets/v2.css?v=20261215q" />
 <style>
 body.v2.brand .b-wrap{display:block;max-width:none;padding:38px 32px 0}
 body.v2.brand .b-side{position:fixed;top:110px;left:40px;width:180px;gap:22px;z-index:20}
@@ -157,7 +157,7 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
           By mapping out the patterns together, it gave us a clearer picture of how people actually use their clothes day to day.
         </p>
         <figure class="case-section-image research-image-placeholder" aria-label="Research section image">
-          <img src="/assets/identifit/research.svg?v=202611142350" alt="Identifit research findings" />
+          <div class="idf-stats" role="img" aria-label="14.3% reorganize their closets monthly; 62% regularly wear half or less of their wardrobe; 65% are still finding their styles"><div class="ist" data-v="14.3"><div class="ipie"></div><span class="inum">0%</span><p>Reorganize their<br />closets monthly</p></div><div class="ist" data-v="62"><div class="ipie"></div><span class="inum">0%</span><p>Regularly wear half or less of<br />the clothes in their wardrobe</p></div><div class="ist" data-v="65"><div class="ipie"></div><span class="inum">0%</span><p>Still in the process<br />of finding their styles</p></div></div>
           <figcaption class="case-photo-caption">Result from analyzing</figcaption>
         </figure>
         <div class="research-insights" aria-label="Research insights">
@@ -519,8 +519,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 function fb(){var t=document.createElement('textarea');t.value=E;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove()}
 document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.querySelector('.cp-msg'),tm;b.addEventListener('click',function(){cp();if(!m)return;m.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){m.classList.remove('on')},1800)})})})();
 </script>
-    <script src="/script.js?v=20261215p"></script>
-  <script>
+    <script src="/script.js?v=20261215q"></script>
+  <script>(function(){var w=document.querySelector(".idf-stats");if(!w)return;var it=[].slice.call(w.querySelectorAll(".ist"));function run(){var t0=null;function f(t){if(!t0)t0=t;it.forEach(function(el,i){var v=parseFloat(el.dataset.v),d=Math.min(Math.max((t-t0-i*180)/1500,0),1),k=1-Math.pow(1-d,3),c=v*k;el.querySelector(".ipie").style.setProperty("--pp",(c*3.6)+"deg");el.querySelector(".inum").textContent=(v%1?c.toFixed(1):Math.round(c))+"%"});if(t-t0<1500+it.length*180)requestAnimationFrame(f)}requestAnimationFrame(f)}if(!("IntersectionObserver" in window)){run();return}new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();run()}},{threshold:.4}).observe(w)})();</script><script>
 (function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
 </script>
 </body>

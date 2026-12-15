@@ -90,3 +90,9 @@ body.v2 .b-kicker .kf{color:var(--body) !important}
 body.v2 .b-head .b-h1{margin-top:20px !important;text-wrap:balance}
 body.v2 p,body.v2 h2,body.v2 h3{text-wrap:pretty}
 body.v2 .b-head .b-facts dt{color:var(--mute)}
+body.v2 .idf-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:28px 8px 8px;font-family:var(--sans)}
+body.v2 .idf-stats .ist{display:flex;flex-direction:column;align-items:center;text-align:center}
+body.v2 .idf-stats .ipie{width:150px;aspect-ratio:1;border-radius:50%;background:conic-gradient(from 90deg,#DFE6F8 0deg var(--pp,0deg),transparent var(--pp,0deg) 360deg)}
+body.v2 .idf-stats .inum{margin-top:28px;padding:5px 14px 6px;border-radius:6px;background:#DFE6F8;color:#4A4E63;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;min-width:68px}
+body.v2 .case-study-section .idf-stats p{margin:18px 0 0 !important;font-size:16px !important;line-height:1.5 !important;color:var(--ink) !important;max-width:none}
+@media (max-width:640px){body.v2 .idf-stats{grid-template-columns:1fr;gap:40px}}
