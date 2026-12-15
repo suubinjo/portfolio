@@ -75,3 +75,5 @@ body.v2 .milestone-focus-goal{height:auto !important}
 body.v2 .milestone-axis-goal{height:var(--gh,154px) !important}
 body.v2 .milestone-axis-feature{top:calc(var(--gh,154px) + 16px) !important}
 body.v2 .milestone-focus-grid ul{padding-bottom:24px !important}
+body.v2 .milestone-focus-grid article{grid-template-columns:minmax(0,1fr);min-width:0}
+body.v2 .milestone-focus-grid ul{align-self:center !important;justify-self:center !important;width:fit-content;max-width:100%;box-sizing:border-box;margin:0 !important;padding:24px 22px 24px 40px !important}
