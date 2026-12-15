@@ -117,3 +117,9 @@ body.v2 .ba .ba-a .identifit-validation-center-after{opacity:1 !important}
 body.v2 .ba .ba-line{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#4A4A4A;z-index:5;pointer-events:none}
 body.v2 .ba .ba-h{position:absolute;top:50%;left:50%;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;background:#4A4A4A;color:#fff;display:flex;align-items:center;justify-content:center;gap:3px;font-size:13px;line-height:1;cursor:ew-resize;z-index:6;box-shadow:0 6px 18px rgba(0,0,0,.18);touch-action:none}
 body.v2 .ba{cursor:ew-resize}
+body.v2 .milestone-solution-prototype::after{display:none !important}
+body.v2 .milestone-prototype-overlay{background:#111 !important}
+body.v2 .milestone-solution-prototype{width:min(100vw - 440px,1120px) !important;max-width:none !important;margin-left:50% !important;transform:translateX(-50%);margin-right:0 !important;border-radius:16px}
+@media (max-width:1100px){body.v2 .milestone-solution-prototype{width:100% !important;margin-left:0 !important;transform:none}}
+body.v2 .identifit-validation-overview,body.v2 .identifit-validation-overview img{width:100% !important;max-width:none !important}
+body.v2 .identifit-validation-interactive{width:100% !important}
