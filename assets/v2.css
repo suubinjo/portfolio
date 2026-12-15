@@ -101,7 +101,7 @@ body.v2 .identifit-insight{width:auto !important}
 body.v2 .identifit-insight-opportunity .identifit-insight-label{color:rgba(255,255,255,.6) !important}
 body.v2 .identifit-solution-media,body.v2 .identifit-solution-media-frame{width:100% !important;max-width:none !important}
 body.v2 .identifit-validation-interactive.ba{width:100% !important;position:relative;user-select:none;-webkit-user-select:none}
-body.v2 .identifit-validation-interactive.ba,body.v2 .identifit-validation-interactive.ba:hover,body.v2 .identifit-validation-interactive.ba:focus-within{background:#ebf1fd !important;border-color:#d6e1fb !important;border-radius:12px !important}
+body.v2 .identifit-validation-interactive.ba,body.v2 .identifit-validation-interactive.ba:hover,body.v2 .identifit-validation-interactive.ba:focus-within{background:linear-gradient(90deg,#fafafa 0,#fafafa var(--bx,50%),#ebf1fd var(--bx,50%),#ebf1fd 100%) !important;border-color:#ececec !important}
 body.v2 .ba .identifit-validation-toggle{display:flex;justify-content:space-between}
 body.v2 .ba .identifit-validation-toggle-sep{display:none}
 body.v2 .ba .identifit-validation-toggle span{color:var(--mute) !important;font-weight:500 !important;transition:color .2s}
@@ -114,6 +114,6 @@ body.v2 .ba .ba-b .identifit-validation-center-after{opacity:0 !important}
 body.v2 .ba .ba-a .identifit-validation-screen-side{opacity:1 !important}
 body.v2 .ba .ba-a .identifit-validation-center-before{opacity:0 !important}
 body.v2 .ba .ba-a .identifit-validation-center-after{opacity:1 !important}
-body.v2 .ba .ba-line{position:absolute;top:-34px;bottom:-28px;width:2px;margin-left:-1px;background:var(--ink);z-index:5;pointer-events:none}
-body.v2 .ba .ba-h{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;gap:6px;font-size:16px;line-height:1;cursor:ew-resize;z-index:6;box-shadow:0 6px 18px rgba(0,0,0,.18);touch-action:none}
+body.v2 .ba .ba-line{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#4A4A4A;z-index:5;pointer-events:none}
+body.v2 .ba .ba-h{position:absolute;top:50%;left:50%;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;background:#4A4A4A;color:#fff;display:flex;align-items:center;justify-content:center;gap:3px;font-size:13px;line-height:1;cursor:ew-resize;z-index:6;box-shadow:0 6px 18px rgba(0,0,0,.18);touch-action:none}
 body.v2 .ba{cursor:ew-resize}
