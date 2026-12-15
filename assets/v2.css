@@ -53,3 +53,7 @@ body.v2{margin:0;background:#fff !important;color:var(--ink);font-family:var(--s
 
 .b-stage.b-stage-vid{aspect-ratio:16/10;border-radius:20px;overflow:hidden;background:#1F4F3D}
 .b-stage.b-stage-vid video{display:block;width:100%;height:100%;object-fit:cover}
+body.v2.brand .case-sheet{margin-top:80px !important}
+body.v2 .case-sheet>.case-study-tdlr-section{margin-top:0 !important}
+body.v2 .case-study-tdlr-section + .case-study-section{margin-top:96px !important;padding-top:0 !important}
+body.v2 .case-study-tdlr-box + .ea-screen-highlights{margin-top:96px !important}
