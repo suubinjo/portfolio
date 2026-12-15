@@ -77,3 +77,6 @@ body.v2 .milestone-axis-feature{top:calc(var(--gh,154px) + 16px) !important}
 body.v2 .milestone-focus-grid ul{padding-bottom:24px !important}
 body.v2 .milestone-focus-grid article{grid-template-columns:minmax(0,1fr);min-width:0}
 body.v2 .milestone-focus-grid ul{align-self:center !important;justify-self:center !important;width:fit-content;max-width:100%;box-sizing:border-box;margin:0 !important;padding:24px 22px 24px 40px !important}
+body.v2 .b-head .b-h1{font-size:clamp(30px,3.2vw,40px) !important;letter-spacing:-.04em !important;line-height:1.1 !important;margin:18px 0 0 !important}
+body.v2 .b-head .b-sub{margin:12px 0 0;font-size:clamp(18px,1.6vw,21px);line-height:1.4;letter-spacing:-.015em;color:var(--mute);max-width:620px}
+body.v2 .b-head .b-facts{margin-top:36px !important;padding-top:24px !important;border-top:1px solid var(--line) !important}
