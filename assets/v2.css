@@ -64,3 +64,14 @@ body.v2 .milestone-pie{background:conic-gradient(#F7D652 0deg var(--pp),transpar
 body.v2 .milestone-pie.go{animation:pie 1.6s cubic-bezier(.22,.8,.2,1) forwards}
 @keyframes pie{from{--pp:0deg}to{--pp:252deg}}
 body.v2 .milestone-pie:not(.armed){--pp:252deg}
+body.v2 .milestone-pie span{font-weight:600 !important}
+body.v2 .milestone-problem-grid{align-items:center !important}
+body.v2 .milestone-problem-copy{align-self:center !important;justify-content:center !important}
+body.v2 .milestone-problem-visual .milestone-stat-card{min-height:0}
+body.v2 .milestone-focus-matrix{width:100% !important;margin-left:0 !important;transform:none !important;padding-left:56px !important}
+body.v2 .milestone-focus-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;grid-template-rows:auto auto;column-gap:14px !important;row-gap:0 !important}
+body.v2 .milestone-focus-grid article{width:auto !important;height:auto !important;display:grid;grid-row:span 2;grid-template-rows:subgrid;border-radius:10px !important}
+body.v2 .milestone-focus-goal{height:auto !important}
+body.v2 .milestone-axis-goal{height:var(--gh,154px) !important}
+body.v2 .milestone-axis-feature{top:calc(var(--gh,154px) + 16px) !important}
+body.v2 .milestone-focus-grid ul{padding-bottom:24px !important}
