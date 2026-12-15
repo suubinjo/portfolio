@@ -57,3 +57,10 @@ body.v2.brand .case-sheet{margin-top:80px !important}
 body.v2 .case-sheet>.case-study-tdlr-section{margin-top:0 !important}
 body.v2 .case-study-tdlr-section + .case-study-section{margin-top:96px !important;padding-top:0 !important}
 body.v2 .case-study-tdlr-box + .ea-screen-highlights{margin-top:96px !important}
+@property --pp{syntax:'<angle>';inherits:false;initial-value:0deg}
+body.v2 .milestone-problem-visual .milestone-stat-card{position:relative !important;inset:auto !important;height:auto !important;min-height:100%;justify-content:center;gap:20px;padding:26px 28px 34px !important;border-radius:16px}
+body.v2 .milestone-stat-card figcaption{position:absolute;left:22px;top:18px;width:auto}
+body.v2 .milestone-pie{background:conic-gradient(#F7D652 0deg var(--pp),transparent var(--pp) 360deg) !important;margin-top:34px !important}
+body.v2 .milestone-pie.go{animation:pie 1.6s cubic-bezier(.22,.8,.2,1) forwards}
+@keyframes pie{from{--pp:0deg}to{--pp:252deg}}
+body.v2 .milestone-pie:not(.armed){--pp:252deg}

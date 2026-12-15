@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="/styles.css?v=202611171906" />
     
     <link rel="stylesheet" href="/brand.css?v=20261211c" />
-  <link rel="stylesheet" href="/assets/v2.css?v=20261215h" />
+  <link rel="stylesheet" href="/assets/v2.css?v=20261215i" />
 <style>
 body.v2.brand .b-wrap{display:block;max-width:none;padding:38px 32px 0}
 body.v2.brand .b-side{position:fixed;top:110px;left:40px;width:180px;gap:22px;z-index:20}
@@ -477,8 +477,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 function fb(){var t=document.createElement('textarea');t.value=E;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove()}
 document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.querySelector('.cp-msg'),tm;b.addEventListener('click',function(){cp();if(!m)return;m.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){m.classList.remove('on')},1800)})})})();
 </script>
-    <script src="/script.js?v=20261215h"></script>
-  <script>
+    <script src="/script.js?v=20261215i"></script>
+  <script>(function(){var p=document.querySelector(".milestone-pie");if(!p||!("IntersectionObserver" in window))return;var s=p.querySelector("span");p.classList.add("armed");s.textContent="0%";new IntersectionObserver(function(es,o){es.forEach(function(x){if(!x.isIntersecting)return;o.disconnect();p.classList.add("go");var t0=null;function f(t){if(!t0)t0=t;var u=Math.min((t-t0)/1600,1),k=1-Math.pow(1-u,3);s.textContent=Math.round(70*k)+"%";if(u<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5}).observe(p)})();</script><script>
 (function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
 </script>
 </body>
