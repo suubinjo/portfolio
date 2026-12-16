@@ -120,6 +120,18 @@ body.v2 .hwg-b>.case-study-section{margin:64px 0 0 !important;padding-top:0 !imp
 body.v2 .hwg-b>.case-study-section:first-child{margin-top:24px !important}
 body.v2 .hwg-b>.case-study-section>.project-type:first-child::before{content:counter(st,decimal-leading-zero);display:inline-block;min-width:26px;margin-right:6px;color:#171717;font-weight:500}
 body.v2 .hwg-b>.case-study-section>h2{font-size:clamp(22px,2vw,26px) !important}
+body.v2 .ins-sh{margin-top:32px;border-top:1px solid #ECECEA}
+body.v2 .ins-r{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid #ECECEA}
+body.v2 .ins-f{display:block;margin-top:6px;font-size:18px;color:#9A9893;letter-spacing:-.02em}
+body.v2 .ins-to{display:block;margin-top:6px;font-size:18px;font-weight:600;color:#171717;letter-spacing:-.02em}
+body.v2 .ins-ar{font-size:20px;color:var(--acc,#FF2D87);text-align:center}
+body.v2 .ins-d{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+body.v2 .ins-dc{background:#F5F4F1;border-radius:20px;padding:24px}
+body.v2 .ins-n{display:block;font-size:13px;color:#9A9893}
+body.v2 .ins-w{display:block;margin-top:28px;font-size:22px;font-weight:600;letter-spacing:-.03em;color:#171717}
+body.v2 .case-study-section .ins-dc p{margin:8px 0 0 !important;font-size:15px !important;line-height:1.5 !important}
+@media(max-width:700px){body.v2 .ins-d{grid-template-columns:1fr}body.v2 .ins-r{grid-template-columns:1fr;gap:6px}body.v2 .ins-ar{text-align:left}}
+body.v2 details.hwg[open]>summary.v-l{position:sticky;top:var(--hwgt,0px);z-index:40;background:#fff;border-bottom:1px solid #ECECEA;transition:top .35s cubic-bezier(.2,.8,.2,1)}
 </style>
 </head>
   <body class="milestone-page case-page brand v2">
@@ -175,7 +187,7 @@ body.v2 .hwg-b>.case-study-section>h2{font-size:clamp(22px,2vw,26px) !important}
 <p class="project-type">Insight</p>
 <h2>Financial plans aren’t made once. They grow with each life stage.</h2>
 <p>Priorities shifted at moments like marriage, buying a home or having a child. So instead of organizing around products, we built the experience around life milestones people can adjust as they go.</p>
-<div class="ins-g"><div class="ins-c"><span class="ins-k">We didn’t</span><span class="ins-x">Ask for a full plan before you start</span><p>Planners that needed detailed inputs upfront lost families before they began.</p></div><div class="ins-c"><span class="ins-k">We didn’t</span><span class="ins-x">Track each savings goal separately</span><p>Separate goals hid how one decision affects the next.</p></div></div>
+<div class="ins-d"><div class="ins-dc"><span class="ins-n">01</span><span class="ins-w">Control</span><p>People struggled to see how a transition unfolds over time.</p></div><div class="ins-dc"><span class="ins-n">02</span><span class="ins-w">Visibility</span><p>It was hard to picture how one decision affects another.</p></div><div class="ins-dc"><span class="ins-n">03</span><span class="ins-w">Confidence</span><p>Clarity mattered as much as money during big transitions.</p></div></div>
 </section>
 <section id="solution" class="case-study-section">
         <p class="project-type">Solution</p>
@@ -519,6 +531,6 @@ document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.quer
   <script>(function(){var m=document.querySelector(".milestone-focus-matrix"),gl=m&&m.querySelector(".milestone-focus-goal");if(!gl)return;function f(){m.style.setProperty("--gh",gl.getBoundingClientRect().height+"px")}f();addEventListener("resize",f);addEventListener("load",f);if(document.fonts)document.fonts.ready.then(f)})();</script><script>(function(){var p=document.querySelector(".milestone-pie");if(!p||!("IntersectionObserver" in window))return;var s=p.querySelector("span");p.classList.add("armed");s.textContent="0%";new IntersectionObserver(function(es,o){es.forEach(function(x){if(!x.isIntersecting)return;o.disconnect();p.classList.add("go");var t0=null;function f(t){if(!t0)t0=t;var u=Math.min((t-t0)/1600,1),k=1-Math.pow(1-u,3);s.textContent=Math.round(70*k)+"%";if(u<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5}).observe(p)})();</script><script>
 (function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
 </script>
-<script>(function(){var d=document.querySelector("details.hwg");if(!d)return;d.addEventListener("toggle",function(){dispatchEvent(new Event("resize"))});document.querySelectorAll('a[href="#process"]').forEach(function(a){a.addEventListener("click",function(){d.open=true})})})();</script>
+<script>(function(){var d=document.querySelector("details.hwg");if(!d)return;var sec=document.getElementById("process"),h=document.querySelector("header.nv");function top(){var v=h&&!h.classList.contains("hid")?h.getBoundingClientRect().bottom:0;document.documentElement.style.setProperty("--hwgt",Math.max(0,v)+"px")}addEventListener("scroll",top,{passive:true});top();if(h)new MutationObserver(function(){top();setTimeout(top,360)}).observe(h,{attributes:true});d.addEventListener("toggle",function(){dispatchEvent(new Event("resize"));if(!d.open&&sec.getBoundingClientRect().top<90)scrollTo(0,sec.getBoundingClientRect().top+scrollY-110)});document.querySelectorAll('a[href="#process"]').forEach(function(a){a.addEventListener("click",function(){d.open=true})})})();</script>
 </body>
 </html>
