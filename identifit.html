@@ -130,6 +130,17 @@ body.v2 .ea-strip-t img{height:clamp(200px,19vw,280px);width:auto;aspect-ratio:4
 body.v2 .ea-strip-t img.w{aspect-ratio:3/2}
 @keyframes eaStrip{to{transform:translateX(calc(-50% - 8px))}}
 @media (prefers-reduced-motion:reduce){body.v2 .ea-strip-t{animation:none}body.v2 .ea-strip{overflow-x:auto}}
+body.v2 #validation .identifit-validation-overview{margin:32px 0 0 !important}
+body.v2 #validation .identifit-validation-quotes-lead{margin-top:56px !important}
+body.v2 .idf-imsg{margin:24px 0 0;display:flex;flex-direction:column;align-items:center}
+body.v2 .im-list{display:flex;flex-direction:column;gap:14px;width:100%;max-width:600px}
+body.v2 .im-row{display:flex;align-items:flex-end;gap:8px}
+body.v2 .im-av{width:40px;height:40px;flex:none;object-fit:contain}
+body.v2 .case-study-section p.im-b{position:relative;margin:0 !important;max-width:min(78%,460px);padding:9px 14px 10px !important;background:#E9E9EB;color:#000 !important;border-radius:20px;font-family:var(--sans,"Inter Tight",sans-serif) !important;font-size:16px !important;line-height:1.35 !important;letter-spacing:-.01em}
+body.v2 p.im-b b{font-weight:600}
+body.v2 p.im-b:before{content:"";position:absolute;left:-7px;bottom:0;width:20px;height:20px;background:#E9E9EB;border-bottom-right-radius:16px}
+body.v2 p.im-b:after{content:"";position:absolute;left:-10px;bottom:0;width:10px;height:20px;background:#fff;border-bottom-right-radius:10px}
+body.v2 .idf-imsg figcaption{margin-top:18px}
 body.v2 .ins-sh{margin-top:32px;border-top:1px solid #ECECEA}
 body.v2 .ins-r{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid #ECECEA}
 body.v2 .ins-f{display:block;margin-top:6px;font-size:18px;color:#9A9893;letter-spacing:-.02em}
@@ -269,88 +280,13 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
           </span>
           to measure how demanding the experience felt, and followed up with a post-test survey to gather additional feedback.
         </p>
-        <p>
-          Here's what we saw from the results and how I improved things.
-        </p>
-        <div class="identifit-validation-items">
-          <figure class="case-section-image identifit-validation-overview" aria-label="Identifit user testing overview">
+<figure class="case-section-image identifit-validation-overview" aria-label="Identifit user testing overview">
             <img src="/assets/identifit/user-test.svg" alt="Identifit user testing overview" />
           </figure>
-          <article class="identifit-validation-item identifit-validation-onboarding">
-            <p class="identifit-validation-item-label">Onboarding – Reducing Learning Curve</p>
-            <div class="identifit-validation-interactive" tabindex="0">
-              <p class="identifit-validation-toggle" aria-hidden="true">
-                <span class="identifit-validation-toggle-before">Before</span><span class="identifit-validation-toggle-sep"> / </span><span class="identifit-validation-toggle-after">After</span>
-              </p>
-              <div class="identifit-validation-screens">
-                <figure class="identifit-validation-screen identifit-validation-screen-side">
-                  <video src="/assets/identifit/onboarding-1.mov" autoplay muted loop playsinline preload="metadata" aria-label="Feature overview onboarding screen"></video>
-                  <figcaption class="identifit-validation-screen-caption">Feature Overview</figcaption>
-                </figure>
-                <figure class="identifit-validation-screen identifit-validation-screen-center">
-                  <div class="identifit-validation-center-videos">
-                    <video class="identifit-validation-center-before" src="/assets/identifit/onboarding-2-before.mov" autoplay muted loop playsinline preload="metadata" aria-label="Personalized questionnaire onboarding screen before"></video>
-                    <video class="identifit-validation-center-after" src="/assets/identifit/onboarding-2.mov" autoplay muted loop playsinline preload="metadata" aria-label="Personalized questionnaire onboarding screen after"></video>
-                  </div>
-                  <figcaption class="identifit-validation-screen-caption">Personalized Q</figcaption>
-                </figure>
-                <figure class="identifit-validation-screen identifit-validation-screen-side">
-                  <video src="/assets/identifit/onboarding-3.mov" autoplay muted loop playsinline preload="metadata" aria-label="Uploading OOTD onboarding screen"></video>
-                  <figcaption class="identifit-validation-screen-caption">Uploading OOTD</figcaption>
-                </figure>
-              </div>
-            </div>
-            <div class="identifit-validation-copy">
-              <div class="identifit-validation-copy-col">
-                <p class="identifit-validation-copy-label">Before</p>
-                <p class="identifit-validation-copy-body">Onboarding focused on personalization but provided little context for how the app worked</p>
-              </div>
-              <div class="identifit-validation-copy-col">
-                <p class="identifit-validation-copy-label">After</p>
-                <p class="identifit-validation-copy-body">Added a feature walkthrough and a guided first task (uploading OOTD) to reduce learning curve</p>
-              </div>
-            </div>
-          </article>
-          <article class="identifit-validation-item">
-            <p class="identifit-validation-item-label">Virtual Closet – Reducing Information Overload</p>
-            <figure class="case-section-image identifit-validation-user-test" aria-label="Virtual Closet user testing results">
-              <img src="/assets/identifit/vc-user-test.svg" alt="Virtual Closet user testing — reducing information overload" />
-            </figure>
-            <div class="identifit-validation-copy">
-              <div class="identifit-validation-copy-col">
-                <p class="identifit-validation-copy-label">Before</p>
-                <p class="identifit-validation-copy-body">Displaying every category at once made the wardrobe feel visually dense and difficult to navigate</p>
-              </div>
-              <div class="identifit-validation-copy-col">
-                <p class="identifit-validation-copy-label">After</p>
-                <p class="identifit-validation-copy-body">Added collapsible categories (dropdown) and switchable grid and list views</p>
-              </div>
-            </div>
-          </article>
-          <article class="identifit-validation-item">
-            <p class="identifit-validation-item-label">Outfit Recs – Reducing Decision Fatigue</p>
-            <figure class="case-section-image identifit-validation-user-test" aria-label="Outfit recommendations user testing results">
-              <img src="/assets/identifit/outfit-rec-user-test.svg" alt="Outfit recommendations user testing — reducing decision fatigue" />
-            </figure>
-            <div class="identifit-validation-copy">
-              <div class="identifit-validation-copy-col">
-                <p class="identifit-validation-copy-label">Before</p>
-                <p class="identifit-validation-copy-body">Showing multiple recommendations encouraged comparison over decision-making</p>
-              </div>
-              <div class="identifit-validation-copy-col">
-                <p class="identifit-validation-copy-label">After</p>
-                <p class="identifit-validation-copy-body">Redesigned the UI into Tinder-like swipe with one large outfit at a time</p>
-              </div>
-            </div>
-          </article>
-        </div>
-        <p class="identifit-validation-quotes-lead">Beyond the tasks we tested, participants also shared direct feedback on their experience.</p>
-        <figure class="case-section-image validation-quotes" aria-label="Validation participant quotes">
-          <img src="/assets/identifit/quotes.svg?v=202611142358" alt="Validation participant quotes" />
-          <figcaption class="case-photo-caption">Quotes from users</figcaption>
-        </figure>
-      </section>
-      <section id="process" class="case-study-section process-section">
+<p class="identifit-validation-quotes-lead">Beyond the tasks we tested, participants also shared direct feedback on their experience.</p>
+<figure class="idf-imsg" aria-label="Quotes from users"><div class="im-list"><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-1.png" alt="" /><p class="im-b">I think this app will help me find out <b>hidden clothes</b> that i didn’t wear it for a long time</p></div><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-2.png" alt="" /><p class="im-b">I’d love to post <b>more OOTDs</b> so I can see my monthly outfit report!</p></div><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-3.png" alt="" /><p class="im-b">It can help me <b>understand my style</b> &amp; <b>explore</b> new looks using the clothes I already own, without much effort</p></div></div><figcaption class="case-photo-caption">Quotes from users</figcaption></figure>
+</section>
+<section id="process" class="case-study-section process-section">
 <details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><svg class="hwg-ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
 <div class="hwg-b">
 <section id="research" class="case-study-section">
@@ -541,7 +477,83 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
           </figure>
         </div>
       </section>
-      </div></details>
+      <section class="case-study-section idf-usertest">
+<p class="project-type">User Test</p>
+<h2>Two rounds, three fixes</h2>
+<p>
+          Here's what we saw from the results and how I improved things.
+        </p>
+<div class="identifit-validation-items">
+          <article class="identifit-validation-item identifit-validation-onboarding">
+            <p class="identifit-validation-item-label">Onboarding – Reducing Learning Curve</p>
+            <div class="identifit-validation-interactive" tabindex="0">
+              <p class="identifit-validation-toggle" aria-hidden="true">
+                <span class="identifit-validation-toggle-before">Before</span><span class="identifit-validation-toggle-sep"> / </span><span class="identifit-validation-toggle-after">After</span>
+              </p>
+              <div class="identifit-validation-screens">
+                <figure class="identifit-validation-screen identifit-validation-screen-side">
+                  <video src="/assets/identifit/onboarding-1.mov" autoplay muted loop playsinline preload="metadata" aria-label="Feature overview onboarding screen"></video>
+                  <figcaption class="identifit-validation-screen-caption">Feature Overview</figcaption>
+                </figure>
+                <figure class="identifit-validation-screen identifit-validation-screen-center">
+                  <div class="identifit-validation-center-videos">
+                    <video class="identifit-validation-center-before" src="/assets/identifit/onboarding-2-before.mov" autoplay muted loop playsinline preload="metadata" aria-label="Personalized questionnaire onboarding screen before"></video>
+                    <video class="identifit-validation-center-after" src="/assets/identifit/onboarding-2.mov" autoplay muted loop playsinline preload="metadata" aria-label="Personalized questionnaire onboarding screen after"></video>
+                  </div>
+                  <figcaption class="identifit-validation-screen-caption">Personalized Q</figcaption>
+                </figure>
+                <figure class="identifit-validation-screen identifit-validation-screen-side">
+                  <video src="/assets/identifit/onboarding-3.mov" autoplay muted loop playsinline preload="metadata" aria-label="Uploading OOTD onboarding screen"></video>
+                  <figcaption class="identifit-validation-screen-caption">Uploading OOTD</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="identifit-validation-copy">
+              <div class="identifit-validation-copy-col">
+                <p class="identifit-validation-copy-label">Before</p>
+                <p class="identifit-validation-copy-body">Onboarding focused on personalization but provided little context for how the app worked</p>
+              </div>
+              <div class="identifit-validation-copy-col">
+                <p class="identifit-validation-copy-label">After</p>
+                <p class="identifit-validation-copy-body">Added a feature walkthrough and a guided first task (uploading OOTD) to reduce learning curve</p>
+              </div>
+            </div>
+          </article>
+          <article class="identifit-validation-item">
+            <p class="identifit-validation-item-label">Virtual Closet – Reducing Information Overload</p>
+            <figure class="case-section-image identifit-validation-user-test" aria-label="Virtual Closet user testing results">
+              <img src="/assets/identifit/vc-user-test.svg" alt="Virtual Closet user testing — reducing information overload" />
+            </figure>
+            <div class="identifit-validation-copy">
+              <div class="identifit-validation-copy-col">
+                <p class="identifit-validation-copy-label">Before</p>
+                <p class="identifit-validation-copy-body">Displaying every category at once made the wardrobe feel visually dense and difficult to navigate</p>
+              </div>
+              <div class="identifit-validation-copy-col">
+                <p class="identifit-validation-copy-label">After</p>
+                <p class="identifit-validation-copy-body">Added collapsible categories (dropdown) and switchable grid and list views</p>
+              </div>
+            </div>
+          </article>
+          <article class="identifit-validation-item">
+            <p class="identifit-validation-item-label">Outfit Recs – Reducing Decision Fatigue</p>
+            <figure class="case-section-image identifit-validation-user-test" aria-label="Outfit recommendations user testing results">
+              <img src="/assets/identifit/outfit-rec-user-test.svg" alt="Outfit recommendations user testing — reducing decision fatigue" />
+            </figure>
+            <div class="identifit-validation-copy">
+              <div class="identifit-validation-copy-col">
+                <p class="identifit-validation-copy-label">Before</p>
+                <p class="identifit-validation-copy-body">Showing multiple recommendations encouraged comparison over decision-making</p>
+              </div>
+              <div class="identifit-validation-copy-col">
+                <p class="identifit-validation-copy-label">After</p>
+                <p class="identifit-validation-copy-body">Redesigned the UI into Tinder-like swipe with one large outfit at a time</p>
+              </div>
+            </div>
+          </article>
+        </div>
+</section>
+</div></details>
 </section>
 <section id="reflection" class="case-study-section identifit-reflection-section">
         <p class="project-type">Reflection</p>
