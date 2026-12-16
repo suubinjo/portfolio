@@ -80,6 +80,47 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 @media (max-width:1300px){body.v2.brand .b-side{display:none}}
 @media (max-width:760px){body.v2.brand .b-wrap{padding:28px 20px 0}body.v2 .b-facts{grid-template-columns:1fr 1fr !important}}
 </style>
+<style>
+body.v2 .case-sheet>.case-study-section:first-child{margin-top:0 !important}
+body.v2 .ea-highlights-only .ea-screen-highlights{margin-top:0 !important}
+body.v2 .case-sheet>.process-section{margin-top:96px !important}
+body.v2 .case-sheet>.process-section+.case-study-section{margin-top:96px !important}
+body.v2 .ins-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+body.v2 .ins-c{border:1px solid #ECECEA;border-radius:20px;padding:24px 26px}
+body.v2 .ins-k{display:block;font-size:13px;color:var(--mute,#8A8883)}
+body.v2 .ins-x{display:block;margin-top:8px;font-size:18px;font-weight:500;letter-spacing:-.02em;color:#9A9893;text-decoration:line-through;text-decoration-color:#C9C7C2}
+body.v2 .case-study-section .ins-c p{margin:10px 0 0 !important;font-size:15px !important;line-height:1.55 !important}
+@media(max-width:700px){body.v2 .ins-g{grid-template-columns:1fr}}
+body.v2 details.hwg>summary{list-style:none;cursor:pointer}
+body.v2 details.hwg>summary::-webkit-details-marker{display:none}
+body.v2 .case-study-section p.hwg-s{margin-top:12px !important}
+body.v2 .hwg-i{position:relative;width:11px;height:11px;flex:none;display:inline-block}
+body.v2 .hwg-i:before,body.v2 .hwg-i:after{content:"";position:absolute;left:0;top:50%;width:11px;height:1.5px;background:currentColor;transform:translateY(-50%)}
+body.v2 .hwg-i:after{transform:translateY(-50%) rotate(90deg);transition:opacity .2s}
+body.v2 details.hwg[open] .hwg-i:after{opacity:0}
+body.v2 .hwg-c{display:none}body.v2 details.hwg[open] .hwg-c{display:inline}body.v2 details.hwg[open] .hwg-o{display:none}
+body.v2 summary.v-a{display:inline-flex;align-items:center;gap:10px;margin-top:6px;color:#171717}
+body.v2 summary.v-a .hwg-t{font-size:22px;font-weight:600;letter-spacing:-.03em}
+body.v2 summary.v-a:hover{color:var(--acc,#FF2D87)}
+body.v2 .hwg-btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;border:1px solid #171717;font-size:15px;font-weight:500;color:#171717;transition:background .2s,color .2s}
+body.v2 summary:hover .hwg-btn{background:#171717;color:#fff}
+body.v2 summary.v-b{display:inline-block;margin-top:24px}
+body.v2 summary.v-c{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px}
+body.v2 .hwg-steps{display:flex;flex-wrap:wrap;gap:8px}
+body.v2 .hs{display:inline-flex;gap:8px;align-items:baseline;padding:9px 14px;border-radius:999px;background:#F4F3F0;font-size:14px;color:#55534F}
+body.v2 details.hwg:has(>summary.v-l){border-top:1px solid #ECECEA;border-bottom:1px solid #ECECEA}
+body.v2 summary.v-l{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;color:#9A9893}
+body.v2 summary.v-l .hwg-l{display:flex;flex-direction:column;gap:4px}
+body.v2 summary.v-l .project-type{margin:0 !important}
+body.v2 summary.v-l .hwg-t{font-size:18px;font-weight:500;letter-spacing:-.02em;color:#171717;transition:color .2s}
+body.v2 summary.v-l:hover .hwg-t{color:var(--acc,#FF2D87)}
+body.v2 .hs b{font-weight:500;color:#171717}
+body.v2 .hwg-b{padding:8px 0 64px;counter-reset:st}
+body.v2 .hwg-b>.case-study-section{margin:64px 0 0 !important;padding-top:0 !important;counter-increment:st}
+body.v2 .hwg-b>.case-study-section:first-child{margin-top:24px !important}
+body.v2 .hwg-b>.case-study-section>.project-type:first-child::before{content:counter(st,decimal-leading-zero);display:inline-block;min-width:26px;margin-right:6px;color:#171717;font-weight:500}
+body.v2 .hwg-b>.case-study-section>h2{font-size:clamp(22px,2vw,26px) !important}
+</style>
 </head>
   <body class="ea-case-page case-page brand v2">
 <header class="nv"><nav aria-label="Main"><a href="/?to=work" aria-current="page">Work<sup>4</sup></a><a href="/about-me/">About</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a></nav></header>
@@ -87,7 +128,7 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
     <div class="b-wrap">
       <aside class="b-side" aria-label="Site navigation">
         <a class="b-back" href="/?to=work">← All work</a>
-        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="tdlr:Overview,problem:The problem,research:Research,pivot:Pivot,solution:Solution,validation:Validation,reflection:Reflection"></nav>
+        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,validation:Validation,process:Process,reflection:Reflection"></nav>
       </aside>
 
       <main class="b-main">
@@ -104,23 +145,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 
         <div class="case-sheet">
 
-      <section id="tdlr" class="case-study-section case-study-tdlr-section ea-tdlr-section">
-        <div class="case-study-tdlr-box">
-          <p class="project-type">Overview</p>
-          <h2>Helping Career Mode managers make sense<br />of their season</h2>
-          <p>
-            This capstone project was developed in collaboration with Electronic Arts to explore how AI could enhance the
-            <span class="term-tooltip" tabindex="0" aria-describedby="second-screen-tooltip">second-screen experience<span class="tooltip-panel" id="second-screen-tooltip" role="tooltip"><strong>What are second-screen experiences?</strong><span>Second-screen experiences are the apps and platforms players use outside the game while they play.</span></span></span>
-            for FC players. After testing our initial concept with players, we shifted our focus to
-            <span class="term-tooltip" tabindex="0" aria-describedby="career-mode-tooltip">Career Mode<span class="tooltip-panel" id="career-mode-tooltip" role="tooltip"><strong>What is Career Mode?</strong><span>Career Mode is one of FC 26’s game modes, where players take on the role of a football manager building their own club.</span></span></span>,
-            where we found a more meaningful role for AI in the gameplay experience. The result was FC Manager+, an AI-powered companion that helps players better understand their season and make informed decisions without taking control away from them.
-          </p>
-          <a class="jump-solution-button" href="#solution">
-            <span class="jump-solution-arrow" aria-hidden="true"></span>
-            Jump to final solution
-          </a>
-        </div>
-        <div class="ea-screen-highlights" aria-label="Screen highlights">
+<section class="case-study-section ea-highlights-only">
+<div class="ea-screen-highlights" aria-label="Screen highlights">
           <p class="project-type">Screen Highlights</p>
           <div class="ea-screen-highlights-media">
             <figure class="ea-screen-highlight-media">
@@ -131,9 +157,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
             </figure>
           </div>
         </div>
-      </section>
-
-      <section id="problem" class="case-study-section ea-problem-section">
+</section>
+<section id="problem" class="case-study-section ea-problem-section">
         <p class="project-type">The Problem</p>
         <h2 class="ea-hmw-title">How might we design AI-powered second-screen experiences that help players interpret gameplay, reflect on performance, and build stronger connections to their club journey?</h2>
         <figure class="case-section-image ea-problem-image" aria-label="Examples of FC career mode community spreadsheets and systems">
@@ -147,115 +172,13 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
         </p>
       </section>
 
-      <section id="research" class="case-study-section ea-research-section">
-        <p class="project-type">Research</p>
-        <h2>Understanding player behaviors</h2>
-        <div class="ea-research-stats" aria-label="Research participant summary">
-          <div class="ea-research-stat">
-            <strong>105</strong>
-            <span>Survey responses</span>
-          </div>
-          <div class="ea-research-stat">
-            <strong>14</strong>
-            <span>Interviews</span>
-          </div>
-          <div class="ea-research-stat">
-            <strong>18-35</strong>
-            <span>Age Range</span>
-          </div>
-        </div>
-        <p>
-          We asked gamers across multiple platforms (PC, console, and mobile players) including our prior target, sports game players. We focused on four areas: gaming habits, second-screen behavior, AI perceptions, and information-seeking behaviors, and were able to find three key insights.
-        </p>
-        <div class="ea-research-insights">
-          <article class="ea-research-insight">
-            <h3>1. Overwhelmed by the amount of in-game information</h3>
-            <p>Many players wanted context, not just raw statistics. From our survey, 63% of participants wished the game to better explain why something happened instead of only showing raw data.</p>
-          </article>
-          <article class="ea-research-insight">
-            <h3>2. Second screen experiences rarely being used to improve gameplay</h3>
-            <p>Second screens were often treated as a way to fill downtime (e.g., scrolling on social media or texting friends) instead of enhancing the gameplay experience.</p>
-          </article>
-          <article class="ea-research-insight">
-            <h3>3. Open to AI, but not AI playing for them</h3>
-            <p>Players wanted AI to explain gameplay statistics and offer helpful suggestions, but worried it might reduce the challenge or take away the satisfaction of improving on their own.</p>
-          </article>
-        </div>
-        <p>
-          One insight that stood out specifically among sports game players was the <strong><span class="ea-highlight">strong connection between real-world fandom and in-game engagement.</span></strong> Unlike many other game genres, players often started playing because they already loved the sport itself. Their attachment to clubs, players, and the broader community made community discussions, shared knowledge, and immersive experiences a much bigger part of how they played and learned the game.
-        </p>
-        <div class="ea-research-blocks">
-          <article class="ea-research-block">
-            <h3>Fragmented player ecosystem</h3>
-            <figure class="ea-competitor-strip">
-              <img src="/assets/ea/competitor-analysis.svg" alt="Competitor analysis across social and performance platforms" />
-            </figure>
-            <p>We analyzed 12 platforms across gaming, sports, social, and performance ecosystems. Analytics tools often overwhelm players with information overload, while content platforms provide general inspiration rather than actionable guidance. Although AI has begun appearing across these platforms, it is primarily used for content recommendations or performance summaries rather than providing contextual support.</p>
-            <p>As a result, most platforms lack personalization tied to individual’s gameplay behavior in real time.  The overall experience is further affected by fragmented workflows, limited real time support, and a heavy reliance on multiple tools.,</p>
-          </article>
-
-          <article class="ea-research-block ea-initial-direction-block">
-            <h3>Initial design opportunities</h3>
-            <figure class="ea-initial-direction-image">
-              <img src="/assets/ea/initial-direction.svg" alt="Initial direction cards for FC 26 Manager Plus" />
-            </figure>
-            <p>Based on the gaps we identified, we initially explored three design opportunities. Rather than building another analytics tool, we wanted to investigate how community, real-world football, and contextual AI could create a more connected second-screen experience.</p>
-          </article>
-
-          <article class="ea-research-block ea-focus-block">
-            <h3>
-              Why
-              <img class="ea-inline-fc-logo" src="/assets/ea/fc-26-logo.svg" alt="EA Sports FC26" />
-              ?
-            </h3>
-            <div class="ea-focus-layout">
-              <img class="ea-worldcup-image" src="/assets/ea/worldcup-logo.avif" alt="2026 FIFA World Cup visual" />
-              <p>
-                To validate these ideas, we needed the right ecosystem. With the 2026 FIFA World Cup approaching, we saw an opportunity to connect real-world football with in-game experiences. Beyond that, players already relied heavily on companion apps, stat websites, and community resources for tactics, transfers, and team building, so FC26 felt like an ideal environment for exploring AI-supported second screen experiences.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="pivot" class="case-study-section ea-pivot-section">
-        <p class="project-type">Pivot</p>
-        <h2>Testing our first direction with real FC Players</h2>
-        <dl class="ea-pivot-brief">
-          <div class="ea-pivot-brief-row">
-            <dt>Participants</dt>
-            <dd>6 FC 26 Players</dd>
-          </div>
-          <div class="ea-pivot-brief-row">
-            <dt>Goal</dt>
-            <dd>Evaluate whether users can quickly recognize the app’s value and navigate core features</dd>
-          </div>
-          <div class="ea-pivot-brief-row">
-            <dt>AI Integration</dt>
-            <dd>Improve players’ skills and stay competitive with friends through rankings and comparisons</dd>
-          </div>
-        </dl>
-        <figure class="ea-pivot-figure">
-          <img src="/assets/ea/mid-fi.svg" alt="Mid-fidelity FC 26 Manager Plus concept screens" />
-        </figure>
-        <p>Our mid-fi tried to support FC players broadly, combining social competition, real-world content, and gameplay insights into one experience. But ... we realized the concept sat awkwardly between different ways of playing FC. Players pointed to several issues with the experience:</p>
-        <figure class="ea-pivot-figure">
-          <img src="/assets/ea/pivot.svg" alt="Feedback themes that led the team to pivot" />
-        </figure>
-        <p>The feedback made us realize that we had designed for FC as a whole without clearly defining which game mode or player experience we were actually supporting. It wasn’t competitive enough for Ultimate Team, yet it didn’t reflect the deeper, long-term experience of Career Mode.</p>
-        <h2>Same game, two very different player experiences</h2>
-        <figure class="ea-pivot-figure">
-          <img src="/assets/ea/ul-vs-ca.svg" alt="Ultimate Mode and Career Mode comparison" />
-        </figure>
-        <p>Career Mode gave us a clearer opportunity for contextual AI. Unlike the fast, match-driven experience of Ultimate Team, Career Mode save builds its own history through seasons of transfers, tactics, and player decisions. We saw an opportunity for AI to make sense of that history and surface stories and insights unique to each player’s journey.</p>
-        <h2>Building on the FC visual language</h2>
-        <figure class="ea-pivot-figure">
-          <img src="/assets/ea/design-system.svg" alt="FC 26 Manager Plus visual system" />
-        </figure>
-        <p>We built the visual system around FC’s dark interface and bold typography, using green as a focused accent for key actions and AI-supported moments. And here’s what it all came together.</p>
-      </section>
-
-      <section id="solution" class="case-study-section ea-solution-section">
+      <section id="insight" class="case-study-section insight-section">
+<p class="project-type">Insight</p>
+<h2>AI should never play for you. It should only show you why.</h2>
+<p>Players wanted help, but improving on their own was the point of Career Mode. So AI appears only at the moment of a decision, and every suggestion can be overridden.</p>
+<div class="ins-g"><div class="ins-c"><span class="ins-k">We didn’t</span><span class="ins-x">Let AI auto-manage the squad</span><p>In 14 interviews, players said it would take away the challenge.</p></div><div class="ins-c"><span class="ins-k">We didn’t</span><span class="ins-x">Build one assistant for all of FC</span><p>Testing with 6 players showed it fit no one, so we pivoted to Career Mode.</p></div></div>
+</section>
+<section id="solution" class="case-study-section ea-solution-section">
         <a
           class="milestone-solution-prototype ea-solution-prototype nav-invert-target"
           href="https://www.figma.com/proto/0zg6O8l8eETNEEZxJt5NvS/HCDE-EA-Capstone?page-id=2252%3A2185&amp;node-id=2248-8296&amp;viewport=293%2C374%2C0.18&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=2248%3A8296"
@@ -363,7 +286,120 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
         </p>
       </section>
 
-      <section id="reflection" class="case-study-section ea-reflection-section">
+      <section id="process" class="case-study-section process-section">
+<details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><span class="hwg-i" aria-hidden="true"></span></summary>
+<div class="hwg-b">
+<section id="research" class="case-study-section ea-research-section">
+        <p class="project-type">Research</p>
+        <h2>Understanding player behaviors</h2>
+        <div class="ea-research-stats" aria-label="Research participant summary">
+          <div class="ea-research-stat">
+            <strong>105</strong>
+            <span>Survey responses</span>
+          </div>
+          <div class="ea-research-stat">
+            <strong>14</strong>
+            <span>Interviews</span>
+          </div>
+          <div class="ea-research-stat">
+            <strong>18-35</strong>
+            <span>Age Range</span>
+          </div>
+        </div>
+        <p>
+          We asked gamers across multiple platforms (PC, console, and mobile players) including our prior target, sports game players. We focused on four areas: gaming habits, second-screen behavior, AI perceptions, and information-seeking behaviors, and were able to find three key insights.
+        </p>
+        <div class="ea-research-insights">
+          <article class="ea-research-insight">
+            <h3>1. Overwhelmed by the amount of in-game information</h3>
+            <p>Many players wanted context, not just raw statistics. From our survey, 63% of participants wished the game to better explain why something happened instead of only showing raw data.</p>
+          </article>
+          <article class="ea-research-insight">
+            <h3>2. Second screen experiences rarely being used to improve gameplay</h3>
+            <p>Second screens were often treated as a way to fill downtime (e.g., scrolling on social media or texting friends) instead of enhancing the gameplay experience.</p>
+          </article>
+          <article class="ea-research-insight">
+            <h3>3. Open to AI, but not AI playing for them</h3>
+            <p>Players wanted AI to explain gameplay statistics and offer helpful suggestions, but worried it might reduce the challenge or take away the satisfaction of improving on their own.</p>
+          </article>
+        </div>
+        <p>
+          One insight that stood out specifically among sports game players was the <strong><span class="ea-highlight">strong connection between real-world fandom and in-game engagement.</span></strong> Unlike many other game genres, players often started playing because they already loved the sport itself. Their attachment to clubs, players, and the broader community made community discussions, shared knowledge, and immersive experiences a much bigger part of how they played and learned the game.
+        </p>
+        <div class="ea-research-blocks">
+          <article class="ea-research-block">
+            <h3>Fragmented player ecosystem</h3>
+            <figure class="ea-competitor-strip">
+              <img src="/assets/ea/competitor-analysis.svg" alt="Competitor analysis across social and performance platforms" />
+            </figure>
+            <p>We analyzed 12 platforms across gaming, sports, social, and performance ecosystems. Analytics tools often overwhelm players with information overload, while content platforms provide general inspiration rather than actionable guidance. Although AI has begun appearing across these platforms, it is primarily used for content recommendations or performance summaries rather than providing contextual support.</p>
+            <p>As a result, most platforms lack personalization tied to individual’s gameplay behavior in real time.  The overall experience is further affected by fragmented workflows, limited real time support, and a heavy reliance on multiple tools.,</p>
+          </article>
+
+          <article class="ea-research-block ea-initial-direction-block">
+            <h3>Initial design opportunities</h3>
+            <figure class="ea-initial-direction-image">
+              <img src="/assets/ea/initial-direction.svg" alt="Initial direction cards for FC 26 Manager Plus" />
+            </figure>
+            <p>Based on the gaps we identified, we initially explored three design opportunities. Rather than building another analytics tool, we wanted to investigate how community, real-world football, and contextual AI could create a more connected second-screen experience.</p>
+          </article>
+
+          <article class="ea-research-block ea-focus-block">
+            <h3>
+              Why
+              <img class="ea-inline-fc-logo" src="/assets/ea/fc-26-logo.svg" alt="EA Sports FC26" />
+              ?
+            </h3>
+            <div class="ea-focus-layout">
+              <img class="ea-worldcup-image" src="/assets/ea/worldcup-logo.avif" alt="2026 FIFA World Cup visual" />
+              <p>
+                To validate these ideas, we needed the right ecosystem. With the 2026 FIFA World Cup approaching, we saw an opportunity to connect real-world football with in-game experiences. Beyond that, players already relied heavily on companion apps, stat websites, and community resources for tactics, transfers, and team building, so FC26 felt like an ideal environment for exploring AI-supported second screen experiences.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="pivot" class="case-study-section ea-pivot-section">
+        <p class="project-type">Pivot</p>
+        <h2>Testing our first direction with real FC Players</h2>
+        <dl class="ea-pivot-brief">
+          <div class="ea-pivot-brief-row">
+            <dt>Participants</dt>
+            <dd>6 FC 26 Players</dd>
+          </div>
+          <div class="ea-pivot-brief-row">
+            <dt>Goal</dt>
+            <dd>Evaluate whether users can quickly recognize the app’s value and navigate core features</dd>
+          </div>
+          <div class="ea-pivot-brief-row">
+            <dt>AI Integration</dt>
+            <dd>Improve players’ skills and stay competitive with friends through rankings and comparisons</dd>
+          </div>
+        </dl>
+        <figure class="ea-pivot-figure">
+          <img src="/assets/ea/mid-fi.svg" alt="Mid-fidelity FC 26 Manager Plus concept screens" />
+        </figure>
+        <p>Our mid-fi tried to support FC players broadly, combining social competition, real-world content, and gameplay insights into one experience. But ... we realized the concept sat awkwardly between different ways of playing FC. Players pointed to several issues with the experience:</p>
+        <figure class="ea-pivot-figure">
+          <img src="/assets/ea/pivot.svg" alt="Feedback themes that led the team to pivot" />
+        </figure>
+        <p>The feedback made us realize that we had designed for FC as a whole without clearly defining which game mode or player experience we were actually supporting. It wasn’t competitive enough for Ultimate Team, yet it didn’t reflect the deeper, long-term experience of Career Mode.</p>
+        <h2>Same game, two very different player experiences</h2>
+        <figure class="ea-pivot-figure">
+          <img src="/assets/ea/ul-vs-ca.svg" alt="Ultimate Mode and Career Mode comparison" />
+        </figure>
+        <p>Career Mode gave us a clearer opportunity for contextual AI. Unlike the fast, match-driven experience of Ultimate Team, Career Mode save builds its own history through seasons of transfers, tactics, and player decisions. We saw an opportunity for AI to make sense of that history and surface stories and insights unique to each player’s journey.</p>
+        <h2>Building on the FC visual language</h2>
+        <figure class="ea-pivot-figure">
+          <img src="/assets/ea/design-system.svg" alt="FC 26 Manager Plus visual system" />
+        </figure>
+        <p>We built the visual system around FC’s dark interface and bold typography, using green as a focused accent for key actions and AI-supported moments. And here’s what it all came together.</p>
+      </section>
+
+      </div></details>
+</section>
+<section id="reflection" class="case-study-section ea-reflection-section">
         <p class="project-type">Reflection</p>
         <h2>Looking Back &amp; Looking Forward</h2>
         <figure class="ea-reflection-post">
@@ -401,5 +437,6 @@ document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.quer
   <script>
 (function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
 </script>
+<script>(function(){var d=document.querySelector("details.hwg");if(!d)return;d.addEventListener("toggle",function(){dispatchEvent(new Event("resize"))});document.querySelectorAll('a[href="#process"]').forEach(function(a){a.addEventListener("click",function(){d.open=true})})})();</script>
 </body>
 </html>

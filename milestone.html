@@ -80,6 +80,47 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 @media (max-width:1300px){body.v2.brand .b-side{display:none}}
 @media (max-width:760px){body.v2.brand .b-wrap{padding:28px 20px 0}body.v2 .b-facts{grid-template-columns:1fr 1fr !important}}
 </style>
+<style>
+body.v2 .case-sheet>.case-study-section:first-child{margin-top:0 !important}
+body.v2 .ea-highlights-only .ea-screen-highlights{margin-top:0 !important}
+body.v2 .case-sheet>.process-section{margin-top:96px !important}
+body.v2 .case-sheet>.process-section+.case-study-section{margin-top:96px !important}
+body.v2 .ins-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+body.v2 .ins-c{border:1px solid #ECECEA;border-radius:20px;padding:24px 26px}
+body.v2 .ins-k{display:block;font-size:13px;color:var(--mute,#8A8883)}
+body.v2 .ins-x{display:block;margin-top:8px;font-size:18px;font-weight:500;letter-spacing:-.02em;color:#9A9893;text-decoration:line-through;text-decoration-color:#C9C7C2}
+body.v2 .case-study-section .ins-c p{margin:10px 0 0 !important;font-size:15px !important;line-height:1.55 !important}
+@media(max-width:700px){body.v2 .ins-g{grid-template-columns:1fr}}
+body.v2 details.hwg>summary{list-style:none;cursor:pointer}
+body.v2 details.hwg>summary::-webkit-details-marker{display:none}
+body.v2 .case-study-section p.hwg-s{margin-top:12px !important}
+body.v2 .hwg-i{position:relative;width:11px;height:11px;flex:none;display:inline-block}
+body.v2 .hwg-i:before,body.v2 .hwg-i:after{content:"";position:absolute;left:0;top:50%;width:11px;height:1.5px;background:currentColor;transform:translateY(-50%)}
+body.v2 .hwg-i:after{transform:translateY(-50%) rotate(90deg);transition:opacity .2s}
+body.v2 details.hwg[open] .hwg-i:after{opacity:0}
+body.v2 .hwg-c{display:none}body.v2 details.hwg[open] .hwg-c{display:inline}body.v2 details.hwg[open] .hwg-o{display:none}
+body.v2 summary.v-a{display:inline-flex;align-items:center;gap:10px;margin-top:6px;color:#171717}
+body.v2 summary.v-a .hwg-t{font-size:22px;font-weight:600;letter-spacing:-.03em}
+body.v2 summary.v-a:hover{color:var(--acc,#FF2D87)}
+body.v2 .hwg-btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;border:1px solid #171717;font-size:15px;font-weight:500;color:#171717;transition:background .2s,color .2s}
+body.v2 summary:hover .hwg-btn{background:#171717;color:#fff}
+body.v2 summary.v-b{display:inline-block;margin-top:24px}
+body.v2 summary.v-c{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px}
+body.v2 .hwg-steps{display:flex;flex-wrap:wrap;gap:8px}
+body.v2 .hs{display:inline-flex;gap:8px;align-items:baseline;padding:9px 14px;border-radius:999px;background:#F4F3F0;font-size:14px;color:#55534F}
+body.v2 details.hwg:has(>summary.v-l){border-top:1px solid #ECECEA;border-bottom:1px solid #ECECEA}
+body.v2 summary.v-l{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;color:#9A9893}
+body.v2 summary.v-l .hwg-l{display:flex;flex-direction:column;gap:4px}
+body.v2 summary.v-l .project-type{margin:0 !important}
+body.v2 summary.v-l .hwg-t{font-size:18px;font-weight:500;letter-spacing:-.02em;color:#171717;transition:color .2s}
+body.v2 summary.v-l:hover .hwg-t{color:var(--acc,#FF2D87)}
+body.v2 .hs b{font-weight:500;color:#171717}
+body.v2 .hwg-b{padding:8px 0 64px;counter-reset:st}
+body.v2 .hwg-b>.case-study-section{margin:64px 0 0 !important;padding-top:0 !important;counter-increment:st}
+body.v2 .hwg-b>.case-study-section:first-child{margin-top:24px !important}
+body.v2 .hwg-b>.case-study-section>.project-type:first-child::before{content:counter(st,decimal-leading-zero);display:inline-block;min-width:26px;margin-right:6px;color:#171717;font-weight:500}
+body.v2 .hwg-b>.case-study-section>h2{font-size:clamp(22px,2vw,26px) !important}
+</style>
 </head>
   <body class="milestone-page case-page brand v2">
 <header class="nv"><nav aria-label="Main"><a href="/?to=work" aria-current="page">Work<sup>4</sup></a><a href="/about-me/">About</a><a href="/resume.html" target="_blank" rel="noreferrer">Résumé ↗</a></nav></header>
@@ -87,7 +128,7 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
     <div class="b-wrap">
       <aside class="b-side" aria-label="Site navigation">
         <a class="b-back" href="/?to=work">← All work</a>
-        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="tdlr:Overview,problem:The problem,research:Research,ideation:Ideation,solution:Solution,delivery:Delivery,reflection:Reflection"></nav>
+        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,delivery:Delivery,process:Process,reflection:Reflection"></nav>
       </aside>
 
       <main class="b-main">
@@ -104,23 +145,7 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
 
         <div class="case-sheet">
 
-      <section id="tdlr" class="case-study-section case-study-tdlr-section milestone-tdlr-section">
-        <div class="case-study-tdlr-box">
-          <p class="project-type">Overview</p>
-          <h2>Reframing financial planning as something people<br />can grow into</h2>
-          <p>
-            This project was developed in a collaboration with Maybank Singapore to understand how young families approach financial planning and why it often feels overwhelming to begin.
-          </p>
-          <p>
-            As we dug deeper, we noticed that financial planning rarely happen as a single, complete plan. Instead, it takes shape through small decisions made over time, as people adjust to different life circumstances. This led us to focus on supporting how people navigate decisions as they go.
-          </p>
-          <a class="jump-solution-button" href="#solution">
-            <span class="jump-solution-arrow" aria-hidden="true"></span>
-            Jump to final solution
-          </a>
-        </div>
-      </section>
-      <section id="problem" class="case-study-section milestone-problem-section">
+<section id="problem" class="case-study-section milestone-problem-section">
         <p class="project-type">The Problem</p>
         <h2 class="milestone-problem-title">How might we support young families navigate Singapore’s interconnected financial milestones with clarity?</h2>
         <div class="milestone-problem-grid">
@@ -146,7 +171,111 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
           </div>
         </div>
       </section>
-      <section id="research" class="case-study-section milestone-research-section">
+      <section id="insight" class="case-study-section insight-section">
+<p class="project-type">Insight</p>
+<h2>Financial plans aren’t made once. They grow with each life stage.</h2>
+<p>Priorities shifted at moments like marriage, buying a home or having a child. So instead of organizing around products, we built the experience around life milestones people can adjust as they go.</p>
+<div class="ins-g"><div class="ins-c"><span class="ins-k">We didn’t</span><span class="ins-x">Ask for a full plan before you start</span><p>Planners that needed detailed inputs upfront lost families before they began.</p></div><div class="ins-c"><span class="ins-k">We didn’t</span><span class="ins-x">Track each savings goal separately</span><p>Separate goals hid how one decision affects the next.</p></div></div>
+</section>
+<section id="solution" class="case-study-section">
+        <p class="project-type">Solution</p>
+        <a
+          class="milestone-solution-prototype"
+          href="https://www.figma.com/proto/fo6tJFaEXZoQI8lHkvkDmD/NUS?page-id=1%3A3&amp;node-id=567-740&amp;p=f&amp;viewport=1323%2C-2662%2C0.23&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=567%3A740"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Open Milestone Seed Figma prototype"
+        >
+          <img src="/assets/milestone/milestone-solution.svg" alt="Milestone Seed app screens" />
+          <span class="milestone-prototype-overlay" aria-hidden="true">
+            <span>View full prototype</span>
+          </span>
+        </a>
+        <h2>Designing for financial decisions as an ongoing process</h2>
+        <p>
+          Instead of setting everything upfront, your plan unfolds and adapts over time. Milestone Seed is built around your life milestones, so you can see what's coming, act when it matters, and adjust as things change.
+        </p>
+        <div class="milestone-solution-timeline" aria-label="Milestone Seed solution walkthrough">
+          <article class="milestone-solution-step">
+            <div class="milestone-solution-copy">
+              <p class="milestone-solution-step-label">01 Onboarding</p>
+              <h3>Start where you are</h3>
+              <div class="milestone-solution-step-body">
+                <p>Connect your account through Maybank2U and <span class="term-tooltip" tabindex="0" aria-describedby="singpass-tooltip">Singpass<span class="tooltip-panel" id="singpass-tooltip" role="tooltip"><strong>What is Singpass?</strong><span>Your all-in-one login in Singapore used for things like your ID info, income, and accessing government or banking services</span></span></span>, so your financial profile is set up automatically.</p>
+                <p>Then choose the life milestone you want to plan for, and a personalized growth track is generated based on your current situation.</p>
+              </div>
+            </div>
+            <div class="milestone-solution-media">
+              <video src="/assets/milestone/01-onboarding.mov" autoplay muted loop playsinline preload="metadata"></video>
+            </div>
+          </article>
+          <article class="milestone-solution-step">
+            <div class="milestone-solution-copy">
+              <p class="milestone-solution-step-label">02 Time Visualization</p>
+              <h3>See your future laid out</h3>
+              <div class="milestone-solution-step-body">
+                <p>View your milestone across time, along with how your finance change along the way.</p>
+                <p>Tap into any milestone to see what it costs, when it happens, and how it affects your overall balance.</p>
+                <p>A monthly summary shows your income, expenses, and net balance, so you always know where you stand.</p>
+              </div>
+            </div>
+            <div class="milestone-solution-media">
+              <img src="/assets/milestone/02-time-visualization.svg" alt="Milestone Seed time visualization screens" />
+            </div>
+          </article>
+          <article class="milestone-solution-step">
+            <div class="milestone-solution-copy">
+              <p class="milestone-solution-step-label">03 Goal Planning</p>
+              <h3>Adjust as your life changes</h3>
+              <div class="milestone-solution-step-body">
+                <p>As new milestones come up, you can add, edit, or remove them anytime.</p>
+                <p>Each milestone expands into detailed branches with one time costs and recurring expenses, helping you account for costs you might not have considered.</p>
+                <p>Your plan stays flexible, so you can adjust without having to start over.</p>
+              </div>
+            </div>
+            <div class="milestone-solution-media">
+              <video src="/assets/milestone/03-goal-planning.mov" autoplay muted loop playsinline preload="metadata"></video>
+            </div>
+          </article>
+          <article class="milestone-solution-step milestone-solution-step-wide">
+            <div class="milestone-solution-copy milestone-solution-copy-label-only">
+              <p class="milestone-solution-step-label">04 Taking Action</p>
+            </div>
+            <div class="milestone-solution-media-wide">
+              <img src="/assets/milestone/04-taking-action.svg" alt="Milestone Seed taking action flows" />
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="delivery" class="case-study-section">
+        <p class="project-type">Delivery</p>
+        <h2>Designing beyond the interface</h2>
+        <p>
+          To bring the concept into a real-world context, we mapped the experience through a service blueprint, laying out user actions and the underlying systems and touchpoints across each phase of the journey. We then created a simple flyer as a first touchpoint we could imagine handing to potential users, something approachable that introduces the idea.
+        </p>
+        <p>
+          We also hosted a small showcase with the Maybank Singapore team, walking them through how the experience plays out and hearing their thoughts in real time.
+        </p>
+        <div class="milestone-delivery-gallery" aria-label="Milestone Seed delivery materials">
+          <button class="milestone-gallery-item milestone-gallery-blueprint" type="button" data-gallery-index="0" aria-label="Open service blueprint">
+            <img src="/assets/milestone/blueprint.svg" alt="Milestone Seed service blueprint" />
+          </button>
+          <div class="milestone-flyer-row">
+            <button class="milestone-gallery-item" type="button" data-gallery-index="1" aria-label="Open flyer outside">
+              <img src="/assets/milestone/flyer-outside.svg" alt="Milestone Seed flyer outside" />
+              <span>Flyer Outside</span>
+            </button>
+            <button class="milestone-gallery-item" type="button" data-gallery-index="2" aria-label="Open flyer inside">
+              <img src="/assets/milestone/flyer-inside.svg" alt="Milestone Seed flyer inside" />
+              <span>Flyer Inside</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="process" class="case-study-section process-section">
+<details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><span class="hwg-i" aria-hidden="true"></span></summary>
+<div class="hwg-b">
+<section id="research" class="case-study-section milestone-research-section">
         <p class="project-type">Research</p>
         <h2>What we heard from families across Singapore</h2>
         <div class="research-stats milestone-research-stats" aria-label="Research participation summary">
@@ -186,7 +315,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
         </div>
       </section>
       <section class="case-study-section milestone-competitor-section" aria-label="Why current financial systems do not fit">
-        <h2>Why current systems don’t fit</h2>
+        <p class="project-type">Competitive analysis</p>
+<h2>Why current systems don’t fit</h2>
         <div class="milestone-competitor-grid">
           <article class="milestone-competitor-card">
             <div class="milestone-competitor-title">
@@ -256,7 +386,8 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
         </p>
       </section>
       <section class="case-study-section milestone-opportunity-section" aria-label="Milestone Seed insights and directions">
-        <h2>Opportunity to move with changing priorities</h2>
+        <p class="project-type">Opportunity</p>
+<h2>Opportunity to move with changing priorities</h2>
         <p>
           So we stepped back and looked at both our research results and competitor analysis and realized that what's missing isn't more features, but something that moves with people as their life changes.
         </p>
@@ -357,102 +488,9 @@ body.v2 .case-sheet figcaption{color:var(--mute) !important;font-size:14px !impo
           </div>
         </div>
       </section>
-      <section id="solution" class="case-study-section">
-        <p class="project-type">Solution</p>
-        <a
-          class="milestone-solution-prototype"
-          href="https://www.figma.com/proto/fo6tJFaEXZoQI8lHkvkDmD/NUS?page-id=1%3A3&amp;node-id=567-740&amp;p=f&amp;viewport=1323%2C-2662%2C0.23&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=567%3A740"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="Open Milestone Seed Figma prototype"
-        >
-          <img src="/assets/milestone/milestone-solution.svg" alt="Milestone Seed app screens" />
-          <span class="milestone-prototype-overlay" aria-hidden="true">
-            <span>View full prototype</span>
-          </span>
-        </a>
-        <h2>Designing for financial decisions as an ongoing process</h2>
-        <p>
-          Instead of setting everything upfront, your plan unfolds and adapts over time. Milestone Seed is built around your life milestones, so you can see what's coming, act when it matters, and adjust as things change.
-        </p>
-        <div class="milestone-solution-timeline" aria-label="Milestone Seed solution walkthrough">
-          <article class="milestone-solution-step">
-            <div class="milestone-solution-copy">
-              <p class="milestone-solution-step-label">01 Onboarding</p>
-              <h3>Start where you are</h3>
-              <div class="milestone-solution-step-body">
-                <p>Connect your account through Maybank2U and <span class="term-tooltip" tabindex="0" aria-describedby="singpass-tooltip">Singpass<span class="tooltip-panel" id="singpass-tooltip" role="tooltip"><strong>What is Singpass?</strong><span>Your all-in-one login in Singapore used for things like your ID info, income, and accessing government or banking services</span></span></span>, so your financial profile is set up automatically.</p>
-                <p>Then choose the life milestone you want to plan for, and a personalized growth track is generated based on your current situation.</p>
-              </div>
-            </div>
-            <div class="milestone-solution-media">
-              <video src="/assets/milestone/01-onboarding.mov" autoplay muted loop playsinline preload="metadata"></video>
-            </div>
-          </article>
-          <article class="milestone-solution-step">
-            <div class="milestone-solution-copy">
-              <p class="milestone-solution-step-label">02 Time Visualization</p>
-              <h3>See your future laid out</h3>
-              <div class="milestone-solution-step-body">
-                <p>View your milestone across time, along with how your finance change along the way.</p>
-                <p>Tap into any milestone to see what it costs, when it happens, and how it affects your overall balance.</p>
-                <p>A monthly summary shows your income, expenses, and net balance, so you always know where you stand.</p>
-              </div>
-            </div>
-            <div class="milestone-solution-media">
-              <img src="/assets/milestone/02-time-visualization.svg" alt="Milestone Seed time visualization screens" />
-            </div>
-          </article>
-          <article class="milestone-solution-step">
-            <div class="milestone-solution-copy">
-              <p class="milestone-solution-step-label">03 Goal Planning</p>
-              <h3>Adjust as your life changes</h3>
-              <div class="milestone-solution-step-body">
-                <p>As new milestones come up, you can add, edit, or remove them anytime.</p>
-                <p>Each milestone expands into detailed branches with one time costs and recurring expenses, helping you account for costs you might not have considered.</p>
-                <p>Your plan stays flexible, so you can adjust without having to start over.</p>
-              </div>
-            </div>
-            <div class="milestone-solution-media">
-              <video src="/assets/milestone/03-goal-planning.mov" autoplay muted loop playsinline preload="metadata"></video>
-            </div>
-          </article>
-          <article class="milestone-solution-step milestone-solution-step-wide">
-            <div class="milestone-solution-copy milestone-solution-copy-label-only">
-              <p class="milestone-solution-step-label">04 Taking Action</p>
-            </div>
-            <div class="milestone-solution-media-wide">
-              <img src="/assets/milestone/04-taking-action.svg" alt="Milestone Seed taking action flows" />
-            </div>
-          </article>
-        </div>
-      </section>
-      <section id="delivery" class="case-study-section">
-        <p class="project-type">Delivery</p>
-        <h2>Designing beyond the interface</h2>
-        <p>
-          To bring the concept into a real-world context, we mapped the experience through a service blueprint, laying out user actions and the underlying systems and touchpoints across each phase of the journey. We then created a simple flyer as a first touchpoint we could imagine handing to potential users, something approachable that introduces the idea.
-        </p>
-        <p>
-          We also hosted a small showcase with the Maybank Singapore team, walking them through how the experience plays out and hearing their thoughts in real time.
-        </p>
-        <div class="milestone-delivery-gallery" aria-label="Milestone Seed delivery materials">
-          <button class="milestone-gallery-item milestone-gallery-blueprint" type="button" data-gallery-index="0" aria-label="Open service blueprint">
-            <img src="/assets/milestone/blueprint.svg" alt="Milestone Seed service blueprint" />
-          </button>
-          <div class="milestone-flyer-row">
-            <button class="milestone-gallery-item" type="button" data-gallery-index="1" aria-label="Open flyer outside">
-              <img src="/assets/milestone/flyer-outside.svg" alt="Milestone Seed flyer outside" />
-              <span>Flyer Outside</span>
-            </button>
-            <button class="milestone-gallery-item" type="button" data-gallery-index="2" aria-label="Open flyer inside">
-              <img src="/assets/milestone/flyer-inside.svg" alt="Milestone Seed flyer inside" />
-              <span>Flyer Inside</span>
-            </button>
-          </div>
-        </div>
-      </section>
-      <section id="reflection" class="case-study-section milestone-reflection-section">
+      </div></details>
+</section>
+<section id="reflection" class="case-study-section milestone-reflection-section">
         <p class="project-type">Reflection</p>
         <h2>Fun class I took from my exchange program! <br> Here's what I've learned: </h2>
         <div class="milestone-reflection-callout">Stakeholder Feedback</div>
@@ -481,5 +519,6 @@ document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.quer
   <script>(function(){var m=document.querySelector(".milestone-focus-matrix"),gl=m&&m.querySelector(".milestone-focus-goal");if(!gl)return;function f(){m.style.setProperty("--gh",gl.getBoundingClientRect().height+"px")}f();addEventListener("resize",f);addEventListener("load",f);if(document.fonts)document.fonts.ready.then(f)})();</script><script>(function(){var p=document.querySelector(".milestone-pie");if(!p||!("IntersectionObserver" in window))return;var s=p.querySelector("span");p.classList.add("armed");s.textContent="0%";new IntersectionObserver(function(es,o){es.forEach(function(x){if(!x.isIntersecting)return;o.disconnect();p.classList.add("go");var t0=null;function f(t){if(!t0)t0=t;var u=Math.min((t-t0)/1600,1),k=1-Math.pow(1-u,3);s.textContent=Math.round(70*k)+"%";if(u<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5}).observe(p)})();</script><script>
 (function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
 </script>
+<script>(function(){var d=document.querySelector("details.hwg");if(!d)return;d.addEventListener("toggle",function(){dispatchEvent(new Event("resize"))});document.querySelectorAll('a[href="#process"]').forEach(function(a){a.addEventListener("click",function(){d.open=true})})})();</script>
 </body>
 </html>
