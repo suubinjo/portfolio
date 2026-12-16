@@ -133,13 +133,17 @@ body.v2 .ea-strip-t img.w{aspect-ratio:3/2}
 body.v2 #validation .identifit-validation-overview{margin:32px 0 0 !important}
 body.v2 #validation .identifit-validation-quotes-lead{margin-top:56px !important}
 body.v2 .idf-imsg{margin:24px 0 0;display:flex;flex-direction:column;align-items:center}
-body.v2 .im-list{display:flex;flex-direction:column;gap:14px;width:100%;max-width:600px}
-body.v2 .im-row{display:flex;align-items:flex-end;gap:8px}
-body.v2 .im-av{width:40px;height:40px;flex:none;object-fit:contain}
-body.v2 .case-study-section p.im-b{position:relative;margin:0 !important;max-width:min(78%,460px);padding:9px 14px 10px !important;background:#E9E9EB;color:#000 !important;border-radius:20px;font-family:var(--sans,"Inter Tight",sans-serif) !important;font-size:16px !important;line-height:1.35 !important;letter-spacing:-.01em}
+body.v2 .im-list{display:flex;flex-direction:column;gap:16px;width:100%}
+body.v2 .im-row{display:flex;align-items:flex-end;gap:12px;padding-right:68px}
+body.v2 .im-row.r{flex-direction:row-reverse;padding-right:0;padding-left:68px}
+body.v2 .im-av{width:56px;height:56px;flex:none;object-fit:contain}
+body.v2 .case-study-section p.im-b{position:relative;flex:1;margin:0 !important;padding:16px 22px 17px !important;background:#F7F7F7;color:#000 !important;border-radius:22px;font-family:var(--sans,"Inter Tight",sans-serif) !important;font-size:16px !important;line-height:1.45 !important;letter-spacing:-.01em}
 body.v2 p.im-b b{font-weight:600}
-body.v2 p.im-b:before{content:"";position:absolute;left:-7px;bottom:0;width:20px;height:20px;background:#E9E9EB;border-bottom-right-radius:16px}
+body.v2 p.im-b:before{content:"";position:absolute;left:-7px;bottom:0;width:20px;height:20px;background:#F7F7F7;border-bottom-right-radius:16px}
 body.v2 p.im-b:after{content:"";position:absolute;left:-10px;bottom:0;width:10px;height:20px;background:#fff;border-bottom-right-radius:10px}
+body.v2 .im-row.r p.im-b:before{left:auto;right:-7px;border-bottom-right-radius:0;border-bottom-left-radius:16px}
+body.v2 .im-row.r p.im-b:after{left:auto;right:-10px;border-bottom-right-radius:0;border-bottom-left-radius:10px}
+@media (max-width:600px){body.v2 .im-row{padding-right:0}body.v2 .im-row.r{padding-left:0}body.v2 .im-av{width:44px;height:44px}}
 body.v2 .idf-imsg figcaption{margin-top:18px}
 body.v2 .ins-sh{margin-top:32px;border-top:1px solid #ECECEA}
 body.v2 .ins-r{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid #ECECEA}
