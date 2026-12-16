@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="/styles.css?v=202611171906" />
     
     <link rel="stylesheet" href="/brand.css?v=20261211c" />
-  <link rel="stylesheet" href="/assets/v2.css?v=20261216c" />
+  <link rel="stylesheet" href="/assets/v2.css?v=20261216e" />
 <style>
 body.v2.brand .b-wrap{display:block;max-width:none;padding:38px 32px 0}
 body.v2.brand .b-side{position:fixed;top:110px;left:40px;width:180px;gap:22px;z-index:20}
@@ -108,13 +108,13 @@ body.v2 summary.v-b{display:inline-block;margin-top:24px}
 body.v2 summary.v-c{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:24px}
 body.v2 .hwg-steps{display:flex;flex-wrap:wrap;gap:8px}
 body.v2 .hs{display:inline-flex;gap:8px;align-items:baseline;padding:9px 14px;border-radius:999px;background:#F4F3F0;font-size:14px;color:#55534F}
-body.v2 summary.v-l{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 30px;border:1px solid #E6E5E2;border-radius:24px;background:transparent;color:#171717;transition:border-color .2s}
+body.v2 summary.v-l{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 22px;border:1px solid #E6E5E2;border-radius:14px;background:transparent;color:#171717;transition:border-color .2s}
 body.v2 summary.v-l:hover{border-color:#CFCDC8}
 body.v2 .hwg-ch{flex:none;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
 body.v2 details.hwg[open] .hwg-ch{transform:rotate(180deg)}
-body.v2 summary.v-l .hwg-l{display:flex;flex-direction:column;gap:4px}
+body.v2 summary.v-l .hwg-l{display:flex;flex-direction:column;gap:2px}
 body.v2 summary.v-l .project-type{margin:0 !important}
-body.v2 summary.v-l .hwg-t{font-size:18px;font-weight:500;letter-spacing:-.02em;color:#171717;transition:color .2s}
+body.v2 summary.v-l .hwg-t{font-size:17px;font-weight:500;letter-spacing:-.02em;color:#171717;transition:color .2s}
 body.v2 summary.v-l:hover .hwg-t{color:var(--acc,#FF2D87)}
 body.v2 .hs b{font-weight:500;color:#171717}
 body.v2 .hwg-b{padding:8px 0 64px;counter-reset:st}
@@ -537,7 +537,7 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
 function fb(){var t=document.createElement('textarea');t.value=E;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}t.remove()}
 document.querySelectorAll('.cpy').forEach(function(b){var m=b.parentElement.querySelector('.cp-msg'),tm;b.addEventListener('click',function(){cp();if(!m)return;m.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){m.classList.remove('on')},1800)})})})();
 </script>
-    <script src="/script.js?v=20261216c"></script>
+    <script src="/script.js?v=20261216e"></script>
   <script>(function(){var m=document.querySelector(".milestone-focus-matrix"),gl=m&&m.querySelector(".milestone-focus-goal");if(!gl)return;function f(){m.style.setProperty("--gh",gl.getBoundingClientRect().height+"px")}f();addEventListener("resize",f);addEventListener("load",f);if(document.fonts)document.fonts.ready.then(f)})();</script><script>(function(){var p=document.querySelector(".milestone-pie");if(!p||!("IntersectionObserver" in window))return;var s=p.querySelector("span");p.classList.add("armed");s.textContent="0%";new IntersectionObserver(function(es,o){es.forEach(function(x){if(!x.isIntersecting)return;o.disconnect();p.classList.add("go");var t0=null;function f(t){if(!t0)t0=t;var u=Math.min((t-t0)/1600,1),k=1-Math.pow(1-u,3);s.textContent=Math.round(70*k)+"%";if(u<1)requestAnimationFrame(f)}requestAnimationFrame(f)})},{threshold:.5}).observe(p)})();</script><script>
 (function(){var h=document.querySelector('header.nv'),y=scrollY;addEventListener('scroll',function(){var n=scrollY;if(n>y&&n>140)h.classList.add('hid');else if(n<y-4||n<140)h.classList.remove('hid');y=n},{passive:true})})();
 </script>
