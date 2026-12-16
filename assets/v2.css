@@ -126,3 +126,11 @@ body.v2 .hcde-tooltip,body.v2 .tooltip-panel{background:#000 !important;-webkit-
 body.v2 .b-kicker .kf a,body.v2 .case-study-section p a{color:inherit;text-decoration:underline;text-decoration-color:#C9C7C2 !important;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
 body.v2 .b-kicker .kf a:hover,body.v2 .case-study-section p a:hover{color:var(--acc,#FF2D87) !important;text-decoration-color:#C9C7C2 !important}
 body.v2 .b-kicker .kf a img{display:inline-block}
+@media (max-width:1300px){
+body.v2.brand .b-side{display:flex !important;position:fixed !important;top:auto !important;bottom:22px;left:20px;width:auto !important;max-width:calc(100vw - 120px);z-index:60}
+body.v2.brand .b-side .b-back{display:none}
+body.v2.brand .section-index.b-toc{display:flex !important;position:static !important;margin:0 !important;width:auto !important;max-width:100% !important;flex-direction:row !important;flex-wrap:nowrap !important;gap:16px !important;overflow-x:auto;scrollbar-width:none;padding:8px 16px !important;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #ECECEA;border-radius:999px}
+body.v2.brand .section-index.b-toc::-webkit-scrollbar{display:none}
+body.v2.brand .section-index.b-toc a{white-space:nowrap;font-size:14px !important;padding:2px 0 !important}
+body.v2 .b-top{border:1px solid #ECECEA;border-radius:999px !important;padding:8px 14px !important;background:rgba(255,255,255,.92) !important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+}
