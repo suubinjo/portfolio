@@ -133,13 +133,16 @@ body.v2 .ea-strip-t img.w{aspect-ratio:3/2}
 body.v2 #validation .identifit-validation-overview{margin:32px 0 0 !important}
 body.v2 #validation .identifit-validation-quotes-lead{margin-top:56px !important}
 body.v2 .idf-imsg{margin:24px 0 0;display:flex;flex-direction:column;align-items:center}
-body.v2 .im-list{display:flex;flex-direction:column;gap:14px;width:100%;max-width:600px}
-body.v2 .im-row{display:flex;align-items:flex-end;gap:8px}
-body.v2 .im-av{width:40px;height:40px;flex:none;object-fit:contain}
-body.v2 .case-study-section p.im-b{position:relative;margin:0 !important;max-width:min(78%,460px);padding:9px 14px 10px !important;background:#E9E9EB;color:#000 !important;border-radius:20px;font-family:var(--sans,"Inter Tight",sans-serif) !important;font-size:16px !important;line-height:1.35 !important;letter-spacing:-.01em}
+body.v2 .im-list{display:flex;flex-direction:column;gap:16px;width:100%}
+body.v2 .im-row{display:flex;align-items:flex-end;gap:12px}
+body.v2 .im-row.r{flex-direction:row-reverse}
+body.v2 .im-av{width:56px;height:56px;flex:none;object-fit:contain}
+body.v2 .case-study-section p.im-b{position:relative;flex:1;margin:0 !important;padding:16px 22px 17px !important;background:#F7F7F7;color:#000 !important;border-radius:22px;font-family:var(--sans,"Inter Tight",sans-serif) !important;font-size:16px !important;line-height:1.4 !important;letter-spacing:-.01em}
 body.v2 p.im-b b{font-weight:600}
-body.v2 p.im-b:before{content:"";position:absolute;left:-7px;bottom:0;width:20px;height:20px;background:#E9E9EB;border-bottom-right-radius:16px}
+body.v2 p.im-b:before{content:"";position:absolute;left:-7px;bottom:0;width:20px;height:20px;background:#F7F7F7;border-bottom-right-radius:16px}
 body.v2 p.im-b:after{content:"";position:absolute;left:-10px;bottom:0;width:10px;height:20px;background:#fff;border-bottom-right-radius:10px}
+body.v2 .im-row.r p.im-b:before{left:auto;right:-7px;border-bottom-right-radius:0;border-bottom-left-radius:16px}
+body.v2 .im-row.r p.im-b:after{left:auto;right:-10px;border-bottom-right-radius:0;border-bottom-left-radius:10px}
 body.v2 .idf-imsg figcaption{margin-top:18px}
 body.v2 .ins-sh{margin-top:32px;border-top:1px solid #ECECEA}
 body.v2 .ins-r{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid #ECECEA}
@@ -284,7 +287,7 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
             <img src="/assets/identifit/user-test.svg" alt="Identifit user testing overview" />
           </figure>
 <p class="identifit-validation-quotes-lead">Beyond the tasks we tested, participants also shared direct feedback on their experience.</p>
-<figure class="idf-imsg" aria-label="Quotes from users"><div class="im-list"><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-1.png" alt="" /><p class="im-b">I think this app will help me find out <b>hidden clothes</b> that i didn’t wear it for a long time</p></div><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-2.png" alt="" /><p class="im-b">I’d love to post <b>more OOTDs</b> so I can see my monthly outfit report!</p></div><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-3.png" alt="" /><p class="im-b">It can help me <b>understand my style</b> &amp; <b>explore</b> new looks using the clothes I already own, without much effort</p></div></div><figcaption class="case-photo-caption">Quotes from users</figcaption></figure>
+<figure class="idf-imsg" aria-label="Quotes from users"><div class="im-list"><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-1.png" alt="" /><p class="im-b">I think this app will help me find out <b>hidden clothes</b> that i didn’t wear it for a long time</p></div><div class="im-row r"><img class="im-av" src="/assets/identifit/memoji-2.png" alt="" /><p class="im-b">I’d love to post <b>more OOTDs</b> so I can see my monthly outfit report!</p></div><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-3.png" alt="" /><p class="im-b">It can help me <b>understand my style</b> &amp; <b>explore</b> new looks using the clothes I already own, without much effort</p></div></div><figcaption class="case-photo-caption">Quotes from users</figcaption></figure>
 </section>
 <section id="process" class="case-study-section process-section">
 <details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><svg class="hwg-ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
