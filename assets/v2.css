@@ -123,3 +123,6 @@ body.v2 .ea-solution-prototype{width:calc(100vw - 80px) !important;max-width:non
 body.v2 .identifit-validation-overview,body.v2 .identifit-validation-overview img{width:100% !important;max-width:none !important}
 body.v2 .identifit-validation-interactive{width:100% !important}
 body.v2 .hcde-tooltip,body.v2 .tooltip-panel{background:#000 !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.v2 .b-kicker .kf a,body.v2 .case-study-section p a{color:inherit;text-decoration:underline;text-decoration-color:#C9C7C2 !important;text-decoration-thickness:1px;text-underline-offset:3px;transition:color .2s}
+body.v2 .b-kicker .kf a:hover,body.v2 .case-study-section p a:hover{color:var(--acc,#FF2D87) !important;text-decoration-color:#C9C7C2 !important}
+body.v2 .b-kicker .kf a img{display:inline-block}
