@@ -132,6 +132,14 @@ body.v2 .ea-strip-t img.w{aspect-ratio:3/2}
 @media (prefers-reduced-motion:reduce){body.v2 .ea-strip-t{animation:none}body.v2 .ea-strip{overflow-x:auto}}
 body.v2 #validation .identifit-validation-overview{margin:32px 0 0 !important}
 body.v2 #validation .identifit-validation-quotes-lead{margin-top:56px !important}
+body.v2 .idf-met{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+body.v2 .im-m{background:#F7F7F7;padding:22px 22px 24px;display:flex;flex-direction:column;gap:22px}
+body.v2 .im-mt{font-size:16px;font-weight:500;color:#5E5E5E;letter-spacing:-.01em}
+body.v2 .im-mv{display:flex;align-items:center;gap:8px;font-size:15px;color:#5E5E5E}
+body.v2 .im-mv b{font-size:22px;font-weight:500;letter-spacing:-.02em}
+body.v2 .im-mv.up svg,body.v2 .im-mv.up b{color:#006DFF}
+body.v2 .im-mv.dn svg,body.v2 .im-mv.dn b{color:#D83632}
+@media(max-width:700px){body.v2 .idf-met{grid-template-columns:1fr}}
 body.v2 .idf-imsg{margin:24px 0 0;display:flex;flex-direction:column;align-items:center}
 body.v2 .im-list{display:flex;flex-direction:column;gap:16px;width:100%}
 body.v2 .im-row{display:flex;align-items:flex-end;gap:12px;padding-right:68px}
@@ -166,7 +174,7 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
     <div class="b-wrap">
       <aside class="b-side" aria-label="Site navigation">
         <a class="b-back" href="/?to=work">← All work</a>
-        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,validation:Validation,reflection:Reflection,process:Process"></nav>
+        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,validation:Validation,process:Process,reflection:Reflection"></nav>
       </aside>
 
       <main class="b-main">
@@ -324,29 +332,6 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
         </p>
       </section>
 
-      <section id="reflection" class="case-study-section ea-reflection-section">
-        <p class="project-type">Reflection</p>
-        <h2>Looking Back &amp; Looking Forward</h2>
-        <figure class="ea-reflection-post">
-          <img src="/assets/ea/reflection-2.svg" alt="LinkedIn reflection post from EA mentor Rigo Ordaz" />
-          <figcaption>Words From Our Mentor</figcaption>
-        </figure>
-
-        <div class="ea-reflection-callout">We value a good pivot!</div>
-        <p>
-          Early on, our team saw pivoting as a sign that we had gotten the design wrong. But during our final presentation, one of the EA employee said “We love a good pivot,” which completely changed my perspective.
-          A good pivot isn’t about starting over, but it’s about learning from users, challenging your assumptions, and having the confidence to change course when the evidence points elsewhere. It became one of the biggest lessons I took away from this project. I also shared my journey in
-          <a href="https://www.linkedin.com/posts/subinjo68_six-months-ago-our-team-partnered-with-electronic-ugcPost-7474732390670553088-NMvP/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAECKaVUBoz4ec8--yck-rBjkEDoS7oWplh4" target="_blank" rel="noreferrer">my linked in post</a>.
-        </p>
-
-        <div class="ea-reflection-divider"></div>
-        <div class="ea-reflection-callout ea-reflection-next">Next Step</div>
-        <p>
-          Talking with FC players during the showcase sparked a lot of ideas for where this project could go next. Many conversations centered around how AI could support experienced Career Mode players, not by taking over decisions, but by helping them discover new clubs, tactics, and ways to play that they might not have considered before. I’d also love to make AI conversations more collaborative, giving managers greater control over AI-generated lineups instead of treating recommendations as fixed answers.
-        </p>
-        <div class="ea-reflection-divider"></div>
-      </section>
-
       <section id="process" class="case-study-section process-section">
 <details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><svg class="hwg-ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
 <div class="hwg-b">
@@ -460,7 +445,30 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
 
       </div></details>
 </section>
-<nav class="cm" aria-label="Other projects"><div class="cm-row"><span class="cm-i cm-p cm-wip" aria-disabled="true"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">MTree</span></span></span><a class="cm-i cm-n" href="/identifit/"><span class="cm-k">Next</span><span class="cm-r"><span class="cm-t">Identifit</span><span class="cm-ar" aria-hidden="true">→</span></span></a></div></nav>
+<section id="reflection" class="case-study-section ea-reflection-section">
+        <p class="project-type">Reflection</p>
+        <h2>Looking Back &amp; Looking Forward</h2>
+        <figure class="ea-reflection-post">
+          <img src="/assets/ea/reflection-2.svg" alt="LinkedIn reflection post from EA mentor Rigo Ordaz" />
+          <figcaption>Words From Our Mentor</figcaption>
+        </figure>
+
+        <div class="ea-reflection-callout">We value a good pivot!</div>
+        <p>
+          Early on, our team saw pivoting as a sign that we had gotten the design wrong. But during our final presentation, one of the EA employee said “We love a good pivot,” which completely changed my perspective.
+          A good pivot isn’t about starting over, but it’s about learning from users, challenging your assumptions, and having the confidence to change course when the evidence points elsewhere. It became one of the biggest lessons I took away from this project. I also shared my journey in
+          <a href="https://www.linkedin.com/posts/subinjo68_six-months-ago-our-team-partnered-with-electronic-ugcPost-7474732390670553088-NMvP/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAECKaVUBoz4ec8--yck-rBjkEDoS7oWplh4" target="_blank" rel="noreferrer">my linked in post</a>.
+        </p>
+
+        <div class="ea-reflection-divider"></div>
+        <div class="ea-reflection-callout ea-reflection-next">Next Step</div>
+        <p>
+          Talking with FC players during the showcase sparked a lot of ideas for where this project could go next. Many conversations centered around how AI could support experienced Career Mode players, not by taking over decisions, but by helping them discover new clubs, tactics, and ways to play that they might not have considered before. I’d also love to make AI conversations more collaborative, giving managers greater control over AI-generated lineups instead of treating recommendations as fixed answers.
+        </p>
+        <div class="ea-reflection-divider"></div>
+      </section>
+
+      <nav class="cm" aria-label="Other projects"><div class="cm-row"><span class="cm-i cm-p cm-wip" aria-disabled="true"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">MTree</span></span></span><a class="cm-i cm-n" href="/identifit/"><span class="cm-k">Next</span><span class="cm-r"><span class="cm-t">Identifit</span><span class="cm-ar" aria-hidden="true">→</span></span></a></div></nav>
         </div>
 
         

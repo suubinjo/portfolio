@@ -132,6 +132,14 @@ body.v2 .ea-strip-t img.w{aspect-ratio:3/2}
 @media (prefers-reduced-motion:reduce){body.v2 .ea-strip-t{animation:none}body.v2 .ea-strip{overflow-x:auto}}
 body.v2 #validation .identifit-validation-overview{margin:32px 0 0 !important}
 body.v2 #validation .identifit-validation-quotes-lead{margin-top:56px !important}
+body.v2 .idf-met{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+body.v2 .im-m{background:#F7F7F7;padding:22px 22px 24px;display:flex;flex-direction:column;gap:22px}
+body.v2 .im-mt{font-size:16px;font-weight:500;color:#5E5E5E;letter-spacing:-.01em}
+body.v2 .im-mv{display:flex;align-items:center;gap:8px;font-size:15px;color:#5E5E5E}
+body.v2 .im-mv b{font-size:22px;font-weight:500;letter-spacing:-.02em}
+body.v2 .im-mv.up svg,body.v2 .im-mv.up b{color:#006DFF}
+body.v2 .im-mv.dn svg,body.v2 .im-mv.dn b{color:#D83632}
+@media(max-width:700px){body.v2 .idf-met{grid-template-columns:1fr}}
 body.v2 .idf-imsg{margin:24px 0 0;display:flex;flex-direction:column;align-items:center}
 body.v2 .im-list{display:flex;flex-direction:column;gap:16px;width:100%}
 body.v2 .im-row{display:flex;align-items:flex-end;gap:12px;padding-right:68px}
@@ -166,7 +174,7 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
     <div class="b-wrap">
       <aside class="b-side" aria-label="Site navigation">
         <a class="b-back" href="/?to=work">← All work</a>
-        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,delivery:Delivery,reflection:Reflection,process:Process"></nav>
+        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,delivery:Delivery,process:Process,reflection:Reflection"></nav>
       </aside>
 
       <main class="b-main">
@@ -310,20 +318,6 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
           </div>
         </div>
       </section>
-      <section id="reflection" class="case-study-section milestone-reflection-section">
-        <p class="project-type">Reflection</p>
-        <h2>Fun class I took from my exchange program! <br> Here's what I've learned: </h2>
-        <div class="milestone-reflection-callout">Stakeholder Feedback</div>
-        <p>
-          Across multiple presentations, I saw how our value proposition gradually became more focused. Much of the feedback centered on narrowing our target audience, refining an overly broad age range, and clearly defining the type of financial offering we were designing.
-        </p>
-        <div class="milestone-reflection-spacer" aria-hidden="true"></div>
-        <div class="milestone-reflection-callout">Given More Time</div>
-        <p>
-          I would focus on further narrowing the user segment within young families and exploring how needs differ across those groups. I would also want to test whether the timeline and guidance feel intuitive for users who are unfamiliar with financial planning tools, without relying on additional explanation.
-        </p>
-      </section>
-
       <section id="process" class="case-study-section process-section">
 <details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><svg class="hwg-ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
 <div class="hwg-b">
@@ -542,7 +536,21 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
       </section>
       </div></details>
 </section>
-<nav class="cm" aria-label="Other projects"><div class="cm-row"><a class="cm-i cm-p" href="/identifit/"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">Identifit</span></span></a><span></span></div></nav>
+<section id="reflection" class="case-study-section milestone-reflection-section">
+        <p class="project-type">Reflection</p>
+        <h2>Fun class I took from my exchange program! <br> Here's what I've learned: </h2>
+        <div class="milestone-reflection-callout">Stakeholder Feedback</div>
+        <p>
+          Across multiple presentations, I saw how our value proposition gradually became more focused. Much of the feedback centered on narrowing our target audience, refining an overly broad age range, and clearly defining the type of financial offering we were designing.
+        </p>
+        <div class="milestone-reflection-spacer" aria-hidden="true"></div>
+        <div class="milestone-reflection-callout">Given More Time</div>
+        <p>
+          I would focus on further narrowing the user segment within young families and exploring how needs differ across those groups. I would also want to test whether the timeline and guidance feel intuitive for users who are unfamiliar with financial planning tools, without relying on additional explanation.
+        </p>
+      </section>
+
+      <nav class="cm" aria-label="Other projects"><div class="cm-row"><a class="cm-i cm-p" href="/identifit/"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">Identifit</span></span></a><span></span></div></nav>
         </div>
 
         

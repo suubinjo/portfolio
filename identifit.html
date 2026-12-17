@@ -132,6 +132,14 @@ body.v2 .ea-strip-t img.w{aspect-ratio:3/2}
 @media (prefers-reduced-motion:reduce){body.v2 .ea-strip-t{animation:none}body.v2 .ea-strip{overflow-x:auto}}
 body.v2 #validation .identifit-validation-overview{margin:32px 0 0 !important}
 body.v2 #validation .identifit-validation-quotes-lead{margin-top:56px !important}
+body.v2 .idf-met{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+body.v2 .im-m{background:#F7F7F7;padding:22px 22px 24px;display:flex;flex-direction:column;gap:22px}
+body.v2 .im-mt{font-size:16px;font-weight:500;color:#5E5E5E;letter-spacing:-.01em}
+body.v2 .im-mv{display:flex;align-items:center;gap:8px;font-size:15px;color:#5E5E5E}
+body.v2 .im-mv b{font-size:22px;font-weight:500;letter-spacing:-.02em}
+body.v2 .im-mv.up svg,body.v2 .im-mv.up b{color:#006DFF}
+body.v2 .im-mv.dn svg,body.v2 .im-mv.dn b{color:#D83632}
+@media(max-width:700px){body.v2 .idf-met{grid-template-columns:1fr}}
 body.v2 .idf-imsg{margin:24px 0 0;display:flex;flex-direction:column;align-items:center}
 body.v2 .im-list{display:flex;flex-direction:column;gap:16px;width:100%}
 body.v2 .im-row{display:flex;align-items:flex-end;gap:12px;padding-right:68px}
@@ -166,7 +174,7 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
     <div class="b-wrap">
       <aside class="b-side" aria-label="Site navigation">
         <a class="b-back" href="/?to=work">← All work</a>
-        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,validation:Validation,reflection:Reflection,process:Process"></nav>
+        <nav class="section-index b-toc" aria-label="Case study navigation" data-sections="problem:The problem,insight:Insight,solution:Solution,validation:Validation,process:Process,reflection:Reflection"></nav>
       </aside>
 
       <main class="b-main">
@@ -285,36 +293,11 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
           </span>
           to measure how demanding each task felt. After fixing three key pain points between rounds, the experience felt noticeably lighter:
         </p>
-<figure class="case-section-image identifit-validation-overview" aria-label="Identifit user testing overview">
-            <img src="/assets/identifit/user-test.svg" alt="Identifit user testing overview" />
-          </figure>
+<div class="idf-met" role="list"><div class="im-m" role="listitem"><span class="im-mt">User Confidence</span><span class="im-mv up"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><b>13%</b><span>(3.75 → 4.25)</span></span></div><div class="im-m" role="listitem"><span class="im-mt">System Complexity</span><span class="im-mv dn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M14 17h7v-7"/></svg><b>30%</b><span>(2.5 → 1.75)</span></span></div><div class="im-m" role="listitem"><span class="im-mt">Interaction Friction</span><span class="im-mv dn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M14 17h7v-7"/></svg><b>22%</b><span>(2.25 → 1.75)</span></span></div></div>
 <p class="identifit-validation-quotes-lead">Beyond the numbers, participants saw real value in rediscovering what they already own:</p>
 <figure class="idf-imsg" aria-label="Quotes from users"><div class="im-list"><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-1.png" alt="" /><p class="im-b"><span>I feel like this app will help me find <b>hidden clothes</b> I haven’t worn in a long time</span></p></div><div class="im-row r"><img class="im-av" src="/assets/identifit/memoji-2.png" alt="" /><p class="im-b"><span>I’d love to post <b>more OOTDs</b> so I can see my monthly outfit report!</span></p></div><div class="im-row"><img class="im-av" src="/assets/identifit/memoji-3.png" alt="" /><p class="im-b"><span>I think it’d help me <b>understand my style</b> and <b>try new looks</b><br />using the clothes I already own, without much effort</span></p></div></div><figcaption class="case-photo-caption">Quotes from users</figcaption></figure>
 </section>
-<section id="reflection" class="case-study-section identifit-reflection-section">
-        <p class="project-type">Reflection</p>
-        <h2>Yayy! Our team won Best Overall Design 🏆</h2>
-        <figure class="case-section-image identifit-reflection-media">
-          <img src="/assets/identifit/no-dash-reflection.svg?v=202611142350" alt="Identifit team presentation day and Best Overall Design certificate" />
-          <figcaption class="case-photo-caption">Team AG on the presentation day &lt;3</figcaption>
-        </figure>
-        <div class="identifit-reflection-callout">A Validated Outcome</div>
-        <p>
-          At the DFA (Design For America) UW Showcase in May 2025, our project was selected as Best Overall Design among six teams, judged and voted on by three industry professionals. It was such a meaningful moment for us because it felt like a recognition of both our solution and how clearly we communicated the problem and our design approach.
-        </p>
-        <div class="identifit-reflection-divider" aria-hidden="true"></div>
-        <div class="identifit-reflection-callout">Given More Time</div>
-        <p>
-          During our interviews, we noticed that outfit decisions can be shaped by race and culture. For some participants, factors like modesty played a big role in how they choose what to wear. We started a second round of interviews with a more diverse group but couldn't explore this further due to time constraints. This was something I hadn't fully considered, and I'd want to dive deeper to design a more inclusive experience.
-        </p>
-        <div class="identifit-reflection-divider" aria-hidden="true"></div>
-        <div class="identifit-reflection-callout">Possible Next Step</div>
-        <p>
-          Right now, the experience focuses on a relatively closed system (your own wardrobe). But in reality, people are constantly influenced by external trends and inspiration. As a next step, I'd be interested in exploring how to connect external sources like fashion communities or lookbooks with users' own wardrobe data. By showing how others style similar pieces, this could help users expand their style without needing to buy new clothes.
-        </p>
-        <div class="identifit-reflection-divider" aria-hidden="true"></div>
-      </section>
-      <section id="process" class="case-study-section process-section">
+<section id="process" class="case-study-section process-section">
 <details class="hwg"><summary class="v-l"><span class="hwg-l"><span class="project-type">Process</span><span class="hwg-t">How we got here</span></span><svg class="hwg-ch" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
 <div class="hwg-b">
 <section id="research" class="case-study-section">
@@ -581,7 +564,30 @@ body.v2 details.hwg[open]>summary.v-l{position:sticky;top:calc(var(--hwgt,0px) +
 </section>
 </div></details>
 </section>
-<nav class="cm" aria-label="Other projects"><div class="cm-row"><a class="cm-i cm-p" href="/ea-games/"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">FC 26 Manager+</span></span></a><span class="cm-i cm-n cm-wip" aria-disabled="true"><span class="cm-k">Next</span><span class="cm-r"><span class="cm-t">Milestone Seed</span><span class="cm-ar" aria-hidden="true">→</span></span></span></div></nav>
+<section id="reflection" class="case-study-section identifit-reflection-section">
+        <p class="project-type">Reflection</p>
+        <h2>Yayy! Our team won Best Overall Design 🏆</h2>
+        <figure class="case-section-image identifit-reflection-media">
+          <img src="/assets/identifit/no-dash-reflection.svg?v=202611142350" alt="Identifit team presentation day and Best Overall Design certificate" />
+          <figcaption class="case-photo-caption">Team AG on the presentation day &lt;3</figcaption>
+        </figure>
+        <div class="identifit-reflection-callout">A Validated Outcome</div>
+        <p>
+          At the DFA (Design For America) UW Showcase in May 2025, our project was selected as Best Overall Design among six teams, judged and voted on by three industry professionals. It was such a meaningful moment for us because it felt like a recognition of both our solution and how clearly we communicated the problem and our design approach.
+        </p>
+        <div class="identifit-reflection-divider" aria-hidden="true"></div>
+        <div class="identifit-reflection-callout">Given More Time</div>
+        <p>
+          During our interviews, we noticed that outfit decisions can be shaped by race and culture. For some participants, factors like modesty played a big role in how they choose what to wear. We started a second round of interviews with a more diverse group but couldn't explore this further due to time constraints. This was something I hadn't fully considered, and I'd want to dive deeper to design a more inclusive experience.
+        </p>
+        <div class="identifit-reflection-divider" aria-hidden="true"></div>
+        <div class="identifit-reflection-callout">Possible Next Step</div>
+        <p>
+          Right now, the experience focuses on a relatively closed system (your own wardrobe). But in reality, people are constantly influenced by external trends and inspiration. As a next step, I'd be interested in exploring how to connect external sources like fashion communities or lookbooks with users' own wardrobe data. By showing how others style similar pieces, this could help users expand their style without needing to buy new clothes.
+        </p>
+        <div class="identifit-reflection-divider" aria-hidden="true"></div>
+      </section>
+      <nav class="cm" aria-label="Other projects"><div class="cm-row"><a class="cm-i cm-p" href="/ea-games/"><span class="cm-k">Previous</span><span class="cm-r"><span class="cm-ar" aria-hidden="true">←</span><span class="cm-t">FC 26 Manager+</span></span></a><span class="cm-i cm-n cm-wip" aria-disabled="true"><span class="cm-k">Next</span><span class="cm-r"><span class="cm-t">Milestone Seed</span><span class="cm-ar" aria-hidden="true">→</span></span></span></div></nav>
         </div>
 
         
