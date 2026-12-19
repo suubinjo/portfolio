@@ -142,3 +142,4 @@ body.v2.brand .b-side .b-back{display:inline-flex !important;position:fixed;left
 body.v2 .b-top{top:calc(var(--hwgt,0px) + 14px) !important;bottom:auto !important;right:20px !important;padding:7px 14px !important;border:1px solid #ECECEA !important;border-radius:999px !important;background:rgba(255,255,255,.92) !important;transition:top .35s cubic-bezier(.2,.8,.2,1)}
 body.v2 details.hwg[open]>summary.v-l{top:calc(var(--hwgt,0px) + 60px) !important}
 }
+html:has(body.brand),html:has(body.v2){background:#fff !important}
