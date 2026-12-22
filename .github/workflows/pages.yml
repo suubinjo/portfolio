@@ -40,7 +40,7 @@ jobs:
             --exclude .cursor \
             --exclude README.md \
             ./ _site/
-          for page in about-me ea-games identifit milestone; do
+          for page in about-me ea-games identifit milestone counton; do
             mkdir -p "_site/$page"
             mv "_site/$page.html" "_site/$page/index.html"
           done
